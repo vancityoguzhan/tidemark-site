@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>TideMark Shift — Motion &amp; Hero Preview</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./tidemark-hero-puzzle.css" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #f7f9fc;
+      color: #182741;
+      font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      padding: 28px 16px 64px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 1040px; margin: 0 auto; }
+    .top {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-bottom: 28px;
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      text-decoration: none; color: #182741; font-weight: 800; font-size: 17px;
+    }
+    .brand-icon {
+      width: 32px; height: 32px; border-radius: 9px;
+      background: #ffffff; border: 1px solid #cfd9e8;
+      display: grid; place-items: center;
+    }
+    .brand-icon svg { width: 20px; height: 20px; }
+    .pill {
+      font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700;
+      color: #294ed1; background: #e9eeff; border: 1px solid #c3d2fc;
+      padding: 5px 11px; border-radius: 999px;
+    }
+    .intro { text-align: center; max-width: 680px; margin: 0 auto 28px; }
+    h1 { font-size: clamp(28px, 6vw, 48px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.08; }
+    .intro p { margin-top: 12px; font-size: 16px; color: #536078; }
+    .section-head {
+      margin: 44px 0 14px;
+      display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px;
+    }
+    .section-head h2 { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
+    .section-head span {
+      font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #536078;
+    }
+    .video-card {
+      background: #ffffff; border: 1px solid #dce3ee; border-radius: 20px;
+      overflow: hidden; box-shadow: 0 18px 48px rgba(24, 39, 65, 0.07);
+    }
+    .video-card video {
+      display: block; width: 100%; height: auto; background: #070b12;
+    }
+    .video-meta {
+      padding: 14px 18px; font-size: 14px; color: #536078; font-weight: 500;
+      border-top: 1px solid #dce3ee;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <a class="brand" href="/">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none"><path d="M5 12c7-8 19-8 26-3M5 20c7-8 19-8 26-3M5 28c7-8 19-8 26-3" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        </span>
+        <span>TideMark Shift</span>
+      </a>
+      <span class="pill">PREVIEW SANDBOX</span>
+    </header>
+
+    <section class="intro">
+      <h1>One ideal schedule.<br/><span style="color:#294ed1;">Emerging from thousands.</span></h1>
+      <p>Live interactive Canvas hero component (~20 KB, zero video lag) plus the two rendered motion films below.</p>
+    </section>
+
+    <div id="tidemark-hero-puzzle"></div>
+
+    <div class="section-head">
+      <h2>1. 54s Tech &amp; Portfolio Showcase</h2>
+      <span>Code + Nano Banana · 3.2 MB</span>
+    </div>
+    <div class="video-card">
+      <video controls playsinline preload="metadata" src="./tidemark-shift-showcase.mp4"></video>
+      <div class="video-meta">Combinatorial puzzle storm → wave squeegee → 64-grid BC labor law pruning → magnetic SUN–SAT snap, Gemini Vision, Impact Preview, Ask-AI, and Stability-Locked Simulation.</div>
+    </div>
+
+    <div class="section-head">
+      <h2>2. 15s 2.5D Photorealistic Teaser</h2>
+      <span>35mm Nano Banana + 2.5D Camera · 1.5 MB</span>
+    </div>
+    <div class="video-card">
+      <video controls playsinline preload="metadata" src="./tidemark-shift-25d-teaser.mp4"></video>
+      <div class="video-meta">Coastal BC boutique hotel at dawn, sunlit concierge desk, fluted glass + spatial HUD, and synthesized trailer score.</div>
+    </div>
+  </main>
+
+  <script src="./tidemark-hero-puzzle.js"></script>
+  <script>
+    window.mountTideMarkHero('#tidemark-hero-puzzle');
+  </script>
+</body>
+</html>

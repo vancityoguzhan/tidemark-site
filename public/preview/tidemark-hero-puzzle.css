@@ -1,0 +1,202 @@
+/* TideMark Shift — Standalone Interactive Hero Puzzle Component
+ * Scoped with .tm-hp-* to drop cleanly into gettidemark.com without CSS collisions.
+ */
+
+.tm-hp-card {
+  --tm-bg: #f7f9fc;
+  --tm-surface: #ffffff;
+  --tm-border: #dce3ee;
+  --tm-ink: #182741;
+  --tm-muted: #536078;
+  --tm-cobalt: #294ed1;
+  --tm-cobalt-soft: #e9eeff;
+  --tm-cobalt-bd: #c3d2fc;
+  --tm-ok-bg: #ecfdf5;
+  --tm-ok-fg: #047857;
+  --tm-ok-bd: #a7f3d0;
+
+  position: relative;
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  background: var(--tm-surface);
+  border: 1px solid var(--tm-border);
+  border-radius: 22px;
+  box-shadow: 0 24px 64px rgba(24, 39, 65, 0.08), 0 2px 8px rgba(24, 39, 65, 0.03);
+  overflow: hidden;
+  font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: var(--tm-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+.tm-hp-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 22px;
+  background: rgba(247, 249, 252, 0.85);
+  border-bottom: 1px solid var(--tm-border);
+}
+
+.tm-hp-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  font-size: 15px;
+  letter-spacing: -0.02em;
+}
+
+.tm-hp-logo {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: #f7f9fc;
+  border: 1px solid #cfd9e8;
+  display: grid;
+  place-items: center;
+  color: var(--tm-ink);
+}
+
+.tm-hp-logo svg {
+  width: 18px;
+  height: 18px;
+}
+
+.tm-hp-badge {
+  font-family: ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--tm-cobalt);
+  background: var(--tm-cobalt-soft);
+  border: 1px solid var(--tm-cobalt-bd);
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+.tm-hp-telemetry {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.tm-hp-stat {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--tm-muted);
+  background: var(--tm-surface);
+  border: 1px solid var(--tm-border);
+  padding: 5px 11px;
+  border-radius: 10px;
+}
+
+.tm-hp-stat strong {
+  color: var(--tm-ink);
+}
+
+.tm-hp-stat.is-ok {
+  background: var(--tm-ok-bg);
+  border-color: var(--tm-ok-bd);
+  color: var(--tm-ok-fg);
+}
+
+.tm-hp-stat.is-ok strong {
+  color: var(--tm-ok-fg);
+}
+
+.tm-hp-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 8.8;
+  min-height: 340px;
+  background: var(--tm-bg);
+  background-image: radial-gradient(rgba(24, 39, 65, 0.055) 1px, transparent 1px);
+  background-size: 24px 24px;
+  cursor: crosshair;
+  user-select: none;
+}
+
+.tm-hp-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.tm-hp-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 22px;
+  background: var(--tm-surface);
+  border-top: 1px solid var(--tm-border);
+}
+
+.tm-hp-status {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--tm-muted);
+}
+
+.tm-hp-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tm-hp-btn {
+  appearance: none;
+  border: 1px solid var(--tm-border);
+  background: var(--tm-surface);
+  color: var(--tm-ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 120ms ease, background 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+.tm-hp-btn:hover {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+.tm-hp-btn:active {
+  transform: scale(0.97);
+}
+
+.tm-hp-btn.is-primary {
+  background: var(--tm-cobalt);
+  border-color: var(--tm-cobalt);
+  color: #ffffff;
+}
+
+.tm-hp-btn.is-primary:hover {
+  background: #213da9;
+}
+
+.tm-hp-btn.is-active {
+  background: var(--tm-cobalt-soft);
+  border-color: var(--tm-cobalt);
+  color: var(--tm-cobalt);
+}
+
+@media (max-width: 640px) {
+  .tm-hp-stage {
+    aspect-ratio: 4 / 3.4;
+    min-height: 290px;
+  }
+  .tm-hp-header, .tm-hp-footer {
+    padding: 12px 14px;
+  }
+}
