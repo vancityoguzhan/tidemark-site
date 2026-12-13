@@ -32,31 +32,30 @@ const { HERO_MODES, HERO_TEAM, analyzeHeroSchedule } = await vite.ssrLoadModule(
   "/src/hero-puzzle-data.ts",
 );
 
-test("TideMark connects the live homepage to the 30-person walkthrough, workbook, and product destinations", async () => {
+test("TideMark presents a concise executive overview of Shift and Incident", async () => {
   const { default: TideMark } = await vite.ssrLoadModule("/src/TideMark.tsx");
   const html = renderToStaticMarkup(React.createElement(TideMark));
   const main = fs.readFileSync(path.join(root, "src/main.tsx"), "utf8");
-  const example = JSON.parse(
-    fs.readFileSync(path.join(root, "src/front-desk-example.json"), "utf8"),
-  );
   assert.match(main, /<TideMark \/>/);
-  assert.match(html, /Thirty people on the desk\. Three weeks in your head\./);
-  assert.match(html, /Daniel Reyes/);
-  assert.match(html, /10 days worked in a row/);
-  assert.match(html, /Week Quality report/);
-  assert.match(html, /Download Excel schedule \(\.xlsx\)/);
+  assert.match(html, /Operational software for the people who run hotels\./);
+  assert.match(html, /<h2 id="shift-heading">TideMark Shift<\/h2>/);
+  assert.match(html, /<h2 id="incident-heading">TideMark Incident<\/h2>/);
+  assert.match(html, /role="tablist"/);
+  assert.match(html, /id="shift-motion-panel"/);
+  assert.match(html, /id="incident-motion-panel"/);
+  assert.match(html, /What it does/);
+  assert.match(html, /How it works/);
+  assert.match(html, /What it delivers/);
   assert.match(html, /aria-label="Request a walkthrough"/);
   assert.match(html, /href="https:\/\/incident\.gettidemark\.com"/);
   assert.match(html, /<video[^>]+preload="none"/);
-  assert.equal(example.weeks.length, 3);
-  assert.ok(example.weeks.every((w: { roster: unknown[] }) => w.roster.length === 30));
-  assert.equal(example.totals.covered_units, example.totals.required_units);
-  assert.equal(example.totals.approved_honoured, example.totals.approved_requests);
-  assert.equal(example.totals.hard_errors, 0);
-  for (const file of ["next-week.mp4", "next-week.vtt", "next-week.jpg", "front-desk-three-weeks.xlsx"]) {
-    assert.ok(fs.existsSync(path.join(root, "public/examples", file)));
+  for (const file of [
+    "public/film/front-desk.mp4",
+    "public/film/front-desk.jpg",
+    "public/film/peak-arrivals.jpg",
+  ]) {
+    assert.ok(fs.existsSync(path.join(root, file)), file);
   }
-  assert.ok(fs.existsSync(path.join(root, "public/film/peak-arrivals.jpg")));
   for (const [, hash] of html.matchAll(/href="#([^"]+)"/g)) {
     assert.ok(html.includes('id="' + hash + '"'), hash);
   }
