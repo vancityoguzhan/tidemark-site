@@ -1014,6 +1014,15 @@ export default function TideMark() {
   const progressRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
+    const meta = document.querySelector<HTMLMetaElement>(
+      'meta[name="theme-color"]',
+    );
+    if (meta) {
+      meta.content = scrolled ? "#f5f3ec" : "#0c1d1f";
+    }
+  }, [scrolled]);
+
+  useEffect(() => {
     const sentinel = sentinelRef.current;
     let observer: IntersectionObserver | null = null;
     if (sentinel && typeof IntersectionObserver !== "undefined") {

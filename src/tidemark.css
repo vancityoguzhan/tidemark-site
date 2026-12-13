@@ -1445,7 +1445,8 @@ h3 {
   justify-content: space-between;
   gap: 16px 28px;
   min-height: 76px;
-  padding-block: 16px;
+  padding-top: 16px;
+  padding-bottom: max(16px, calc(env(safe-area-inset-bottom) + 16px));
   font-size: var(--text-sm);
 }
 
@@ -1639,8 +1640,14 @@ h3 {
     grid-template-columns: 1fr;
   }
 
+  .productStage {
+    order: -1;
+  }
+
   .founderPortrait {
-    max-width: 320px;
+    width: 100%;
+    max-width: 420px;
+    margin-inline: auto;
   }
 }
 
@@ -1704,12 +1711,21 @@ h3 {
   .heroContent {
     margin-inline: auto;
     padding-top: 46vh;
-    padding-bottom: 76px;
+    padding-bottom: calc(84px + env(safe-area-inset-bottom));
   }
 
   .heroFilmControl {
     right: 14px;
-    bottom: 16px;
+    bottom: calc(20px + env(safe-area-inset-bottom));
+  }
+
+  .pillarTab {
+    padding: 14px 16px;
+  }
+
+  .pillarTab[aria-selected="false"] .pillarCopyDark,
+  .pillarTab[aria-selected="false"] .pillarCopyLight {
+    display: none;
   }
 
   .propertyInterlude figcaption .wrap {
