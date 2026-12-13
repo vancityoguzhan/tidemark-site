@@ -7,14 +7,6 @@
 }
 
 @font-face {
-  font-family: Newsreader;
-  src: url("@fontsource-variable/newsreader/files/newsreader-latin-standard-italic.woff2");
-  font-weight: 200 800;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
   font-family: Albert;
   src: url("@fontsource-variable/albert-sans/files/albert-sans-latin-wght-normal.woff2");
   font-weight: 100 900;
@@ -131,6 +123,19 @@ video {
   margin-inline: auto;
 }
 
+.tmSite {
+  position: relative;
+}
+
+.scrollSentinel {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 36px;
+  pointer-events: none;
+}
+
 .skipLink {
   position: fixed;
   top: -120px;
@@ -155,6 +160,8 @@ video {
   position: fixed;
   inset: 0 0 auto 0;
   z-index: 30;
+  contain: layout style;
+  transform: translateZ(0);
   color: #ffffff;
   background: linear-gradient(
     180deg,
@@ -568,6 +575,8 @@ h3 {
 .uiCanvas {
   border-radius: 12px;
   overflow: hidden;
+  contain: layout style paint;
+  touch-action: pan-y;
   font-variant-numeric: tabular-nums;
 }
 
@@ -1275,6 +1284,7 @@ h3 {
   background: var(--bg-sheet);
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
+  contain: layout style;
 }
 
 .founderGrid {
@@ -1327,6 +1337,7 @@ h3 {
 .contactSection {
   padding-block: clamp(68px, 8.5vw, 120px);
   background: var(--bg-paper);
+  contain: layout style;
 }
 
 .contactGrid {
@@ -1495,27 +1506,27 @@ h3 {
   }
 }
 
-@keyframes interludeParallax {
+@keyframes scrollProgressGrow {
   from {
-    transform: scale(1.14) translateY(-6%);
+    transform: scaleX(0);
   }
   to {
-    transform: scale(1.14) translateY(6%);
+    transform: scaleX(1);
   }
 }
 
-@keyframes interludeFrame {
+@keyframes interludeParallax {
   from {
-    clip-path: inset(5% 3.5% round 16px);
+    transform: scale(1.12) translateY(-5%);
   }
   to {
-    clip-path: inset(0% 0% round 0px);
+    transform: scale(1.12) translateY(5%);
   }
 }
 
 @keyframes portraitLift {
   from {
-    transform: translateY(20px) scale(0.97);
+    transform: translateY(16px) scale(0.98);
   }
   to {
     transform: translateY(0) scale(1);
@@ -1577,21 +1588,27 @@ h3 {
     animation: barGrow 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
   }
 
+  @supports (animation-timeline: scroll()) {
+    .scrollProgressFill {
+      animation: scrollProgressGrow linear both;
+      animation-timeline: scroll(root block);
+    }
+  }
+
   @supports (animation-timeline: view()) {
     .propertyInterlude {
       view-timeline-name: --interlude;
-      animation: interludeFrame linear both;
-      animation-timeline: view();
-      animation-range: entry 0% entry 60%;
     }
 
     .propertyInterlude img {
+      will-change: transform;
       animation: interludeParallax linear both;
       animation-timeline: --interlude;
       animation-range: entry 0% exit 100%;
     }
 
     .founderPortrait {
+      will-change: transform;
       animation: portraitLift linear both;
       animation-timeline: view();
       animation-range: entry 0% entry 55%;

@@ -113,6 +113,7 @@ function useInViewOnce<T extends HTMLElement>(threshold = 0.16) {
 
 function FrontDeskHeroFilm() {
   const filmRef = useRef<HTMLVideoElement>(null);
+  const userPausedRef = useRef(false);
   const [playing, setPlaying] = useState(false);
 
   useEffect(() => {
@@ -122,19 +123,30 @@ function FrontDeskHeroFilm() {
     const connection = (
       navigator as Navigator & { connection?: { saveData?: boolean } }
     ).connection;
-    if (!motion.matches && !connection?.saveData) {
+    const canAutoplay = () => !motion.matches && !connection?.saveData;
+
+    if (canAutoplay()) {
       void video.play().catch(() => {});
     }
-    const pause = () => video.pause();
-    motion.addEventListener("change", pause);
-    const observer = new IntersectionObserver(([entry]) => {
-      if (!entry.isIntersecting) pause();
-    });
+    const handleMotionChange = () => {
+      if (motion.matches) video.pause();
+    };
+    motion.addEventListener("change", handleMotionChange);
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) {
+          video.pause();
+        } else if (!userPausedRef.current && canAutoplay() && video.paused) {
+          void video.play().catch(() => {});
+        }
+      },
+      { threshold: 0.1 },
+    );
     observer.observe(video);
     return () => {
-      motion.removeEventListener("change", pause);
+      motion.removeEventListener("change", handleMotionChange);
       observer.disconnect();
-      pause();
+      video.pause();
     };
   }, []);
 
@@ -160,8 +172,13 @@ function FrontDeskHeroFilm() {
         onClick={() => {
           const video = filmRef.current;
           if (!video) return;
-          if (video.paused) void video.play().catch(() => {});
-          else video.pause();
+          if (video.paused) {
+            userPausedRef.current = false;
+            void video.play().catch(() => {});
+          } else {
+            userPausedRef.current = true;
+            video.pause();
+          }
         }}
       >
         <span aria-hidden="true">{playing ? "❚❚" : "▶"}</span>
@@ -180,17 +197,24 @@ function ShiftMotionGraphic({
   inView: boolean;
   onSwipe: (dir: 1 | -1) => void;
 }) {
-  const touchStartX = useRef<number | null>(null);
+  const touchStart = useRef<{ x: number; y: number } | null>(null);
 
   function handleTouchStart(event: TouchEvent<HTMLDivElement>) {
-    touchStartX.current = event.touches[0]?.clientX ?? null;
+    const touch = event.touches[0];
+    touchStart.current = touch ? { x: touch.clientX, y: touch.clientY } : null;
   }
 
   function handleTouchEnd(event: TouchEvent<HTMLDivElement>) {
-    if (touchStartX.current === null) return;
-    const dx = (event.changedTouches[0]?.clientX ?? touchStartX.current) - touchStartX.current;
-    touchStartX.current = null;
-    if (Math.abs(dx) >= 44) {
+    if (!touchStart.current) return;
+    const touch = event.changedTouches[0];
+    if (!touch) {
+      touchStart.current = null;
+      return;
+    }
+    const dx = touch.clientX - touchStart.current.x;
+    const dy = touch.clientY - touchStart.current.y;
+    touchStart.current = null;
+    if (Math.abs(dx) >= 48 && Math.abs(dx) > Math.abs(dy) * 1.5) {
       onSwipe(dx < 0 ? 1 : -1);
     }
   }
@@ -231,7 +255,7 @@ function ShiftMotionGraphic({
         </div>
       </div>
 
-      <div className="shiftBody" key={`${activeIdx}-${inView}`}>
+      <div className="shiftBody" key={activeIdx}>
         {activeIdx === 0 && (
           <div className="shiftViewRoster">
             <div className="shiftSummaryStrip">
@@ -374,7 +398,7 @@ function IncidentMotionGraphic({
   inView: boolean;
   onSwipe: (dir: 1 | -1) => void;
 }) {
-  const touchStartX = useRef<number | null>(null);
+  const touchStart = useRef<{ x: number; y: number } | null>(null);
   const steps = [
     "1 Notes & privacy",
     "2 Checklist",
@@ -384,14 +408,21 @@ function IncidentMotionGraphic({
   const activeStep = activeIdx === 0 ? 0 : activeIdx === 1 ? 1 : 3;
 
   function handleTouchStart(event: TouchEvent<HTMLDivElement>) {
-    touchStartX.current = event.touches[0]?.clientX ?? null;
+    const touch = event.touches[0];
+    touchStart.current = touch ? { x: touch.clientX, y: touch.clientY } : null;
   }
 
   function handleTouchEnd(event: TouchEvent<HTMLDivElement>) {
-    if (touchStartX.current === null) return;
-    const dx = (event.changedTouches[0]?.clientX ?? touchStartX.current) - touchStartX.current;
-    touchStartX.current = null;
-    if (Math.abs(dx) >= 44) {
+    if (!touchStart.current) return;
+    const touch = event.changedTouches[0];
+    if (!touch) {
+      touchStart.current = null;
+      return;
+    }
+    const dx = touch.clientX - touchStart.current.x;
+    const dy = touch.clientY - touchStart.current.y;
+    touchStart.current = null;
+    if (Math.abs(dx) >= 48 && Math.abs(dx) > Math.abs(dy) * 1.5) {
       onSwipe(dx < 0 ? 1 : -1);
     }
   }
@@ -434,7 +465,7 @@ function IncidentMotionGraphic({
         ))}
       </div>
 
-      <div className="incidentBody" key={`${activeIdx}-${inView}`}>
+      <div className="incidentBody" key={activeIdx}>
         {activeIdx === 0 && (
           <div className="incidentTransform">
             <div className="incidentCard">
@@ -650,7 +681,10 @@ function PropertyInterlude() {
       <img
         src="/film/peak-arrivals.jpg"
         alt="Front desk colleagues welcoming arriving guests in a sunlit coastal hotel lobby"
+        width={1280}
+        height={720}
         loading="lazy"
+        decoding="async"
       />
       <figcaption>
         <div className="wrap">
@@ -782,7 +816,10 @@ function FounderNote() {
           <img
             src="/oguzhan-gur.jpg"
             alt="Oguzhan Gur, founder of TideMark"
+            width={768}
+            height={1024}
             loading="lazy"
+            decoding="async"
           />
         </figure>
         <div className="founderCopy revealItem">
@@ -822,6 +859,7 @@ function ContactSection() {
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    if (status === "sending") return;
     const body = new FormData(event.currentTarget);
     setStatus("sending");
     try {
@@ -972,36 +1010,70 @@ function ContactSection() {
 
 export default function TideMark() {
   const [scrolled, setScrolled] = useState(false);
+  const sentinelRef = useRef<HTMLDivElement>(null);
   const progressRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
+    const sentinel = sentinelRef.current;
+    let observer: IntersectionObserver | null = null;
+    if (sentinel && typeof IntersectionObserver !== "undefined") {
+      observer = new IntersectionObserver(
+        ([entry]) => setScrolled(!entry.isIntersecting),
+        { threshold: 0 },
+      );
+      observer.observe(sentinel);
+    }
+
+    const nativeScrollTimeline =
+      typeof CSS !== "undefined" &&
+      CSS.supports("animation-timeline", "scroll()");
+
+    if (nativeScrollTimeline && observer) {
+      return () => observer?.disconnect();
+    }
+
+    let maxScroll = Math.max(
+      1,
+      document.documentElement.scrollHeight - window.innerHeight,
+    );
     let frame = 0;
+
     const update = () => {
       frame = 0;
       const y = window.scrollY;
-      setScrolled(y > 36);
-      const maxScroll =
-        document.documentElement.scrollHeight - window.innerHeight;
-      const ratio = maxScroll > 0 ? Math.min(1, Math.max(0, y / maxScroll)) : 0;
-      if (progressRef.current) {
+      if (!observer) setScrolled(y > 36);
+      if (!nativeScrollTimeline && progressRef.current) {
+        const ratio = Math.min(1, Math.max(0, y / maxScroll));
         progressRef.current.style.transform = `scaleX(${ratio})`;
       }
     };
+
     const onScroll = () => {
       if (!frame) frame = window.requestAnimationFrame(update);
     };
+
+    const onResize = () => {
+      maxScroll = Math.max(
+        1,
+        document.documentElement.scrollHeight - window.innerHeight,
+      );
+      onScroll();
+    };
+
     update();
     window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", onScroll, { passive: true });
+    window.addEventListener("resize", onResize, { passive: true });
     return () => {
+      observer?.disconnect();
       window.cancelAnimationFrame(frame);
       window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("resize", onScroll);
+      window.removeEventListener("resize", onResize);
     };
   }, []);
 
   return (
     <div id="top" className="tmSite">
+      <div ref={sentinelRef} className="scrollSentinel" aria-hidden="true" />
       <a className="skipLink" href="#main">
         Skip to content
       </a>
