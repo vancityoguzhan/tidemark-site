@@ -1,0 +1,352 @@
+{
+  "stages": [
+    [
+      [
+        "AM front desk",
+        "AM supervisor",
+        "Training AM",
+        "AM supervisor",
+        "Off",
+        "AM supervisor",
+        "Off"
+      ],
+      [
+        "PM front desk",
+        "Off",
+        "AM supervisor",
+        "Off",
+        "AM front desk",
+        "AM front desk",
+        "AM front desk"
+      ],
+      [
+        "GY night audit",
+        "Off",
+        "Off",
+        "GY night audit",
+        "GY night audit",
+        "GY night audit",
+        "GY night audit"
+      ],
+      [
+        "Off",
+        "Off",
+        "Off",
+        "PM front desk",
+        "PM front desk",
+        "Off",
+        "PM front desk"
+      ],
+      [
+        "AM supervisor",
+        "GY night audit",
+        "GY night audit",
+        "Off",
+        "AM supervisor",
+        "Off",
+        "AM supervisor"
+      ],
+      [
+        "Off",
+        "AM front desk",
+        "AM front desk",
+        "AM front desk",
+        "Off",
+        "PM front desk",
+        "Off"
+      ],
+      [
+        "Off",
+        "PM front desk",
+        "PM front desk",
+        "Off",
+        "Off",
+        "Off",
+        "Off"
+      ]
+    ],
+    [
+      [
+        "PM front desk",
+        "AM supervisor",
+        "Training AM",
+        "AM supervisor",
+        "Off",
+        "AM supervisor",
+        "Off"
+      ],
+      [
+        "PM front desk",
+        "Off",
+        "AM supervisor",
+        "Off",
+        "AM front desk",
+        "AM front desk",
+        "AM front desk"
+      ],
+      [
+        "GY night audit",
+        "Off",
+        "Off",
+        "GY night audit",
+        "GY night audit",
+        "GY night audit",
+        "GY night audit"
+      ],
+      [
+        "Off",
+        "Off",
+        "Off",
+        "PM front desk",
+        "PM front desk",
+        "Off",
+        "PM front desk"
+      ],
+      [
+        "AM supervisor",
+        "GY night audit",
+        "GY night audit",
+        "Off",
+        "AM supervisor",
+        "Off",
+        "AM supervisor"
+      ],
+      [
+        "Off",
+        "AM front desk",
+        "AM front desk",
+        "AM front desk",
+        "Off",
+        "PM front desk",
+        "Off"
+      ],
+      [
+        "Off",
+        "PM front desk",
+        "PM front desk",
+        "Off",
+        "Off",
+        "Off",
+        "Off"
+      ]
+    ],
+    [
+      [
+        "PM front desk",
+        "Off",
+        "Training AM",
+        "AM supervisor",
+        "AM front desk",
+        "AM supervisor",
+        "Off"
+      ],
+      [
+        "AM front desk",
+        "AM supervisor",
+        "AM supervisor",
+        "Off",
+        "Off",
+        "AM front desk",
+        "AM front desk"
+      ],
+      [
+        "GY night audit",
+        "Off",
+        "Off",
+        "GY night audit",
+        "GY night audit",
+        "GY night audit",
+        "GY night audit"
+      ],
+      [
+        "Off",
+        "Off",
+        "Off",
+        "PM front desk",
+        "PM front desk",
+        "Off",
+        "PM front desk"
+      ],
+      [
+        "AM supervisor",
+        "GY night audit",
+        "GY night audit",
+        "Off",
+        "AM supervisor",
+        "Off",
+        "AM supervisor"
+      ],
+      [
+        "Off",
+        "AM front desk",
+        "AM front desk",
+        "AM front desk",
+        "Off",
+        "PM front desk",
+        "Off"
+      ],
+      [
+        "Off",
+        "PM front desk",
+        "PM front desk",
+        "Off",
+        "Off",
+        "Off",
+        "Off"
+      ]
+    ]
+  ],
+  "weekly": [
+    [
+      28,
+      232,
+      4,
+      12,
+      2,
+      1,
+      0
+    ],
+    [
+      27,
+      232,
+      4,
+      13,
+      2,
+      1,
+      1
+    ],
+    [
+      28,
+      232,
+      5,
+      14,
+      2,
+      1,
+      0
+    ]
+  ],
+  "monthly": [
+    [
+      208,
+      1696,
+      46,
+      87,
+      6,
+      4,
+      0
+    ],
+    [
+      208,
+      1696,
+      51,
+      88,
+      7,
+      4,
+      0
+    ]
+  ],
+  "changes": [
+    {
+      "day": 2,
+      "member": 5,
+      "before": "AM front desk",
+      "after": "Off"
+    },
+    {
+      "day": 4,
+      "member": 5,
+      "before": "Off",
+      "after": "AM front desk"
+    },
+    {
+      "day": 2,
+      "member": 11,
+      "before": "Off",
+      "after": "AM front desk"
+    },
+    {
+      "day": 4,
+      "member": 11,
+      "before": "AM front desk",
+      "after": "Off"
+    },
+    {
+      "day": 8,
+      "member": 1,
+      "before": "AM front desk",
+      "after": "Off"
+    },
+    {
+      "day": 9,
+      "member": 1,
+      "before": "Off",
+      "after": "AM front desk"
+    },
+    {
+      "day": 14,
+      "member": 5,
+      "before": "PM front desk",
+      "after": "AM supervisor"
+    },
+    {
+      "day": 9,
+      "member": 8,
+      "before": "AM front desk",
+      "after": "Off"
+    },
+    {
+      "day": 14,
+      "member": 8,
+      "before": "Off",
+      "after": "PM front desk"
+    },
+    {
+      "day": 11,
+      "member": 10,
+      "before": "Off",
+      "after": "PM front desk"
+    },
+    {
+      "day": 14,
+      "member": 10,
+      "before": "AM supervisor",
+      "after": "Off"
+    },
+    {
+      "day": 8,
+      "member": 11,
+      "before": "Off",
+      "after": "AM front desk"
+    },
+    {
+      "day": 11,
+      "member": 11,
+      "before": "PM front desk",
+      "after": "Off"
+    },
+    {
+      "day": 22,
+      "member": 10,
+      "before": "GY night audit",
+      "after": "Off"
+    },
+    {
+      "day": 23,
+      "member": 10,
+      "before": "Off",
+      "after": "PM supervisor"
+    },
+    {
+      "day": 22,
+      "member": 15,
+      "before": "Off",
+      "after": "GY night audit"
+    },
+    {
+      "day": 23,
+      "member": 15,
+      "before": "PM supervisor",
+      "after": "Off"
+    }
+  ]
+}

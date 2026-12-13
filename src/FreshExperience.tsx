@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import "./fresh.css";
+import HotelDay from "./HotelDay";
 import ProductIllustration from "./ProductIllustration";
 import IncidentIllustration from "./IncidentIllustration";
 import TidalField from "./TidalField";
@@ -37,23 +38,23 @@ const screens = [
 const incidentScreens = [
   {
     name: "Hide private details",
-    title: "Real names never leave your device.",
-    text: "Before drafting begins, guest names, phone numbers, emails, and addresses are replaced with placeholders right in your browser. Hide your hotel name with one tap, too.",
+    title: "Detected names stay on your device. Review before drafting.",
+    text: "Before drafting begins, guest names, phone numbers, emails, and addresses are replaced with placeholders right in your browser so you can review them first. Hide your property name with one tap, too.",
   },
   {
     name: "BC checklists",
-    title: "16 BC incident guides, built in.",
-    text: "Covers 16 British Columbia hotel situations, from WorkSafeBC staff injuries to guest slips, food safety, and security. It skips what you already noted and asks only for what’s missing.",
+    title: "16 BC workplace & hotel guides, built in.",
+    text: "Covers 16 BC workplace & hotel guides (WorkSafeBC, guest slips, food safety, security). It skips what you already noted and flags unclear wording or missing facts before drafting.",
   },
   {
     name: "Draft & fact check",
     title: "Every draft is checked against your notes.",
-    text: "Turns shift notes into a calm, factual report, then checks every detail so nothing is added, dropped, or softened from what happened.",
+    text: "Turns typed or dictated shift notes, or 3 built-in BC sample scenarios, into a calm, factual report, then flags discrepancies for you to review.",
   },
   {
-    name: "Letterhead & PDF",
-    title: "Finished offline. Ready to print.",
-    text: "Restores real names locally without sending anything online, adds your hotel letterhead and logo, and saves a clean printable PDF.",
+    name: "PDF, Word & QR seal",
+    title: "Restored locally in your browser. Ready to share.",
+    text: "Restores real names locally in your browser, applies your letterhead and a tamper-evident QR verification seal, and exports a printable PDF or editable Word (.docx) file.",
   },
 ];
 function Arrow() {
@@ -158,7 +159,9 @@ export default function FreshExperience() {
   }, [formState]);
   const activeMode =
     HERO_MODES.find((mode) => mode.id === heroMode) ?? HERO_MODES[0];
+  const manualAnalysis = analyzeHeroSchedule(HERO_MODES[0].grid);
   const analysis = analyzeHeroSchedule(activeMode.grid);
+  const scoreDelta = analysis.scheduleScore - manualAnalysis.scheduleScore;
   const preferenceSummary = analysis.morganSunOff
     ? `Morgan off Sun · ${analysis.shiftMismatches.length} Mid shifts for Alex`
     : analysis.shiftMismatches.length === 0
@@ -206,21 +209,29 @@ export default function FreshExperience() {
         </div>
       </header>
       <main id="fmain">
-        <section className="fHeroZone">
+        <HotelDay />
+        <section className="fHeroZone" id="week">
           <div className="fTidalLayer" aria-hidden="true">
             <TidalField harmony={activeMode.harmony} />
           </div>
           <div className="fHero fWidth">
-            <div className="fHeroCopy">
-              <h1>A better week starts here.</h1>
-              <p>
-                Spend less time untangling the weekly roster.{" "}
-                <span className="fShiftInline">TideMark Shift</span> weighs
-                coverage, days off, and team requests so you don’t have to.
-              </p>
-              <a className="fButton" href="#fcontact">
-                Request a walkthrough <Arrow />
-              </a>
+            <div className="hdPuzzle">
+              <div>
+                <span className="hdLabel">06:00 &nbsp; / &nbsp; Planning the week</span>
+                <h2>Can Morgan have <em>Sunday off?</em></h2>
+                <p>Five people. Twenty-four shifts. The front desk needs an extra person each morning from Friday to Sunday. Compare three ways to cover the week.</p>
+              </div>
+              <div className="hdChart" aria-label="Required front desk shifts">
+                {HERO_DAYS.map(day => (
+                  <div key={day.short}>
+                    <strong>{day.requiredCount}</strong>
+                    {Array.from({length: day.requiredCount}, (_, i) => (
+                      <i key={i} data-peak={day.peak && !i}/>
+                    ))}
+                    {day.short}
+                  </div>
+                ))}
+              </div>
             </div>
             <div className="fWeekStage" data-state={activeMode.dataState}>
               <div className="fWeekHeader">
@@ -253,7 +264,8 @@ export default function FreshExperience() {
               </p>
               <table className="fRoster">
                 <caption className="fSr">
-                  Sample front-desk schedule under {activeMode.label}:{" "}
+                  Sample front-desk schedule under {activeMode.label}: schedule
+                  score {analysis.scheduleScore} of 100,{" "}
                   {analysis.coveredShifts} of {analysis.requiredShifts} shifts
                   covered, {analysis.tightTurnarounds.length} late-to-early
                   shifts, and {analysis.consecutiveRestCount} of 5 team members
@@ -276,69 +288,110 @@ export default function FreshExperience() {
                   </tr>
                 </thead>
                 <tbody>
-                  {HERO_TEAM.map((person, row) => (
-                    <tr key={person.name}>
-                      <th scope="row">
-                        <span className="fPersonName">{person.name}</span>
-                        <span className="fPersonRule">
-                          {person.constraintSummary}
-                        </span>
-                      </th>
-                      {HERO_DAYS.map((day, col) => {
-                        const cell = activeMode.grid[row][col];
-                        const meta = getCellMeta(activeMode.grid, row, col);
-                        const baseClass =
-                          cell === "AM"
-                            ? "fShiftAM"
-                            : cell === "Mid"
-                              ? "fShiftMid"
-                              : cell === "PM"
-                                ? "fShiftPM"
-                                : cell === "Leave"
-                                  ? "fLeave"
-                                  : meta.isConsecutiveRest
-                                    ? "fOffConsec"
-                                    : "fOffSplit";
-                        const modClass =
-                          meta.isTightPair || meta.isTightMorning
-                            ? " fTight"
-                            : meta.isPreferenceTradeoff
-                              ? " fTradeoff"
-                              : "";
-                        return (
-                          <td key={day.short}>
-                            <span className={`${baseClass}${modClass}`}>
-                              {cell}
-                              {meta.isTightPair && (
-                                <span className="fSr">
-                                  {" "}
-                                  (tight turnaround before morning shift)
-                                </span>
-                              )}
-                              {meta.isTightMorning && (
-                                <span className="fSr">
-                                  {" "}
-                                  (tight turnaround after evening shift)
-                                </span>
-                              )}
-                              {meta.isPreferenceTradeoff && (
-                                <span className="fSr">
-                                  {" "}
-                                  (outside preferred shift)
-                                </span>
-                              )}
-                              {meta.isLeave && (
-                                <span className="fSr"> (approved leave)</span>
-                              )}
+                  {HERO_TEAM.map((person, row) => {
+                    const personScore = analysis.employeeScores[row];
+                    const personTone =
+                      personScore < 70
+                        ? "tension"
+                        : personScore === 100
+                          ? "calm"
+                          : "neutral";
+                    return (
+                      <tr key={person.name}>
+                        <th scope="row">
+                          <span className="fPersonHead">
+                            <span className="fPersonName">{person.name}</span>
+                            <span
+                              className="fPersonScore"
+                              data-tone={personTone}
+                              aria-label={`score ${personScore} of 100`}
+                            >
+                              {personScore}
                             </span>
-                          </td>
-                        );
-                      })}
-                    </tr>
-                  ))}
+                          </span>
+                          <span className="fPersonRule">
+                            {person.constraintSummary}
+                          </span>
+                        </th>
+                        {HERO_DAYS.map((day, col) => {
+                          const cell = activeMode.grid[row][col];
+                          const meta = getCellMeta(activeMode.grid, row, col);
+                          const baseClass =
+                            cell === "AM"
+                              ? "fShiftAM"
+                              : cell === "Mid"
+                                ? "fShiftMid"
+                                : cell === "PM"
+                                  ? "fShiftPM"
+                                  : cell === "Leave"
+                                    ? "fLeave"
+                                    : meta.isConsecutiveRest
+                                      ? "fOffConsec"
+                                      : "fOffSplit";
+                          const modClass =
+                            meta.isTightPair || meta.isTightMorning
+                              ? " fTight"
+                              : meta.isPreferenceTradeoff
+                                ? " fTradeoff"
+                                : "";
+                          return (
+                            <td key={day.short}>
+                              <span className={`${baseClass}${modClass}`}>
+                                {cell}
+                                {meta.isTightPair && (
+                                  <span className="fSr">
+                                    {" "}
+                                    (tight turnaround before morning shift)
+                                  </span>
+                                )}
+                                {meta.isTightMorning && (
+                                  <span className="fSr">
+                                    {" "}
+                                    (tight turnaround after evening shift)
+                                  </span>
+                                )}
+                                {meta.isPreferenceTradeoff && (
+                                  <span className="fSr">
+                                    {" "}
+                                    (outside preferred shift)
+                                  </span>
+                                )}
+                                {meta.isLeave && (
+                                  <span className="fSr"> (approved leave)</span>
+                                )}
+                              </span>
+                            </td>
+                          );
+                        })}
+                      </tr>
+                    );
+                  })}
                 </tbody>
               </table>
               <dl className="fWeekLedger" aria-live="polite" aria-atomic="true">
+                <div className="fScoreCell">
+                  <dt>Schedule score</dt>
+                  <dd
+                    className="fScoreValue"
+                    data-tone={analysis.scheduleScore < 80 ? "tension" : "calm"}
+                  >
+                    <span>{analysis.scheduleScore}</span>
+                    <span className="fScoreMax">/ 100</span>
+                    {scoreDelta > 0 && (
+                      <span className="fScoreDelta">
+                        +{scoreDelta}
+                        <span className="fSr"> compared to manual draft</span>
+                      </span>
+                    )}
+                  </dd>
+                  <span className="fScoreTrack" aria-hidden="true">
+                    <span
+                      className="fScoreFill"
+                      data-tone={analysis.scheduleScore < 80 ? "tension" : "calm"}
+                      style={{ width: `${analysis.scheduleScore}%` }}
+                    />
+                  </span>
+                </div>
                 <div>
                   <dt>Coverage</dt>
                   <dd data-tone="steady">
@@ -388,44 +441,19 @@ export default function FreshExperience() {
             </div>
           </div>
         </section>
-        <section className="fSuiteBand" aria-label="TideMark products">
-          <div className="fWidth fSuiteGrid">
-            <div className="fSuiteItem">
-              <h3>TideMark Shift</h3>
-              <p>
-                Weekly scheduling built for the hard parts: busy weekends, days
-                off together, and staff requests, with the final call always
-                yours.
-              </p>
-              <div className="fSuiteActions">
-                <a href="#fshift">
-                  Explore Shift <Arrow />
-                </a>
-                <span>Walkthrough &amp; pilot</span>
-              </div>
-            </div>
-            <div className="fSuiteItem">
-              <h3>TideMark Incident</h3>
-              <p>
-                BC incident reporting in your browser. Turn shift notes into a
-                printable PDF while guest and staff names stay on your device.
-              </p>
-              <div className="fSuiteActions">
-                <a href="#fincident">
-                  Explore Incident <Arrow />
-                </a>
-                <span>Try it at incident.gettidemark.com</span>
-              </div>
-            </div>
+        <div className="hdChapter">
+          <img src="/lobby.jpg" alt="" loading="lazy" />
+          <div className="fWidth">
+            <span className="hdLabel">15:00 &nbsp; / &nbsp; Check-in</span>
+            <p>Every arrival <em>starts on the roster.</em></p>
           </div>
-        </section>
+        </div>
         <section className="fProduct" id="fshift">
           <div className="fWidth">
             <div className="fSectionHead">
               <h2>TideMark Shift</h2>
               <p>
-                Everything you balance before publishing: busy check-in days,
-                time-off requests, and the people behind the schedule.
+                Set staffing levels for busy days, check leave requests against coverage and review the week before you publish.
               </p>
             </div>
             <div className="fTour">
@@ -546,43 +574,10 @@ export default function FreshExperience() {
         <section className="fApproach" id="fapproach">
           <div className="fWidth">
             <div className="fSectionHead">
-              <h2>How Shift builds your week.</h2>
-              <p>
-                A good schedule isn’t just filled slots. It balances hotel
-                coverage, real rest, and a fair week for your team.
-              </p>
+              <h2>Bring your busiest week.</h2>
+              <p>We’ll walk through your staffing rules and the requests that are hardest to fit. You decide what to change before the schedule goes out.</p>
+              <a className="fButton" href="#fcontact">Request a walkthrough <Arrow /></a>
             </div>
-            <ol className="fSteps">
-              <li>
-                <div>
-                  <h3>Set what your week needs.</h3>
-                  <p>
-                    Enter how many people each shift needs, who can cover each
-                    role, approved time off, and shift preferences.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div>
-                  <h3>Let Shift work through the puzzle.</h3>
-                  <p>
-                    Instead of juggling cells by hand, let Shift weigh the
-                    options to keep days off together, avoid late-to-early
-                    turns, and meet more requests.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <div>
-                  <h3>Review the trade-offs, then publish.</h3>
-                  <p>
-                    Look over each person’s week with every trade-off clear
-                    upfront. Keep what works, tweak the rest, and publish when
-                    you’re ready.
-                  </p>
-                </div>
-              </li>
-            </ol>
             <details className="fDetails">
               <summary>
                 Does Shift always find the best possible schedule?
@@ -597,16 +592,20 @@ export default function FreshExperience() {
             </details>
           </div>
         </section>
+        <div className="hdChapter">
+          <img src="/hall.jpg" alt="" loading="lazy" />
+          <div className="fWidth">
+            <span className="hdLabel">22:00 &nbsp; / &nbsp; Handover</span>
+            <p>The next shift <em>needs the details.</em></p>
+          </div>
+        </div>
         <section className="fIncident" id="fincident">
           <div className="fWidth">
             <div className="fIncidentHead">
               <div className="fIncidentHeadMain">
                 <h2>TideMark Incident</h2>
                 <p>
-                  Writing an incident report after a busy shift shouldn’t feel
-                  like drafting a legal brief. Turn rough shift notes into a
-                  clear, BC-ready PDF while guest and staff names stay on your
-                  device.
+                  Type or dictate your notes. Review private details, answer follow-up questions and check the draft before exporting a PDF or editable Word report.
                 </p>
               </div>
               <div className="fIncidentHeadAction">
@@ -620,7 +619,15 @@ export default function FreshExperience() {
                   <span className="fSr">, opens in a new tab</span>
                 </a>
                 <p className="fIncidentMeta">
-                  incident.gettidemark.com · No sign-up · Runs in your browser
+                  Free · No sign-up ·{" "}
+                  <a
+                    href="https://incident.gettidemark.com/verify"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Verify a report <span aria-hidden="true">↗</span>
+                    <span className="fSr">, opens in a new tab</span>
+                  </a>
                 </p>
               </div>
             </div>
@@ -755,17 +762,13 @@ export default function FreshExperience() {
             />
           </div>
           <div className="fStoryBody">
+            <span className="hdLabel">A note from the founder</span>
             <h2>From the other side of the desk.</h2>
             <p>
-              I work on hotel operations and the systems behind them: studying
-              how a property runs day to day, spotting where teams lose hours to
-              manual work, and building straightforward tools to solve it.
+              I work in hotel operations in British Columbia. I built TideMark around two jobs I know well. One starts with a week of requests and a blank roster. The other starts with a few hurried notes at the end of a shift.
             </p>
             <p>
-              My goal with TideMark is simple: let software handle the
-              repetitive scheduling and paperwork so managers spend less time in
-              spreadsheets, teams get better weeks, and guests feel the
-              difference.
+              I want managers to have time to talk to the person asking for Sunday off and to follow up with the guest who needed help.
             </p>
             <a
               className="fFounder"
@@ -782,7 +785,8 @@ export default function FreshExperience() {
         <section className="fContact" id="fcontact">
           <div className="fWidth fContactGrid">
             <div>
-              <h2>Let’s talk about your team.</h2>
+              <span className="hdLabel">British Columbia &nbsp; / &nbsp; Canada</span>
+              <h2>Let’s talk about <em>your hotel.</em></h2>
               <p>
                 Tell me about your property and what slows your week down. I’ll
                 reply personally to set up a walkthrough and see whether

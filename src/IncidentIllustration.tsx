@@ -1,5 +1,23 @@
 import { useState } from "react";
 
+function SealQr() {
+  return (
+    <svg
+      className="iiQrSvg"
+      viewBox="0 0 21 21"
+      width="42"
+      height="42"
+      aria-hidden="true"
+    >
+      <rect width="21" height="21" rx="2" fill="#ffffff" />
+      <path
+        fill="#161513"
+        d="M1 1h7v7H1V1zm1 1v5h5V2H2zm1.5 1.5h2v2h-2v-2zM13 1h7v7h-7V1zm1 1v5h5V2h-5zm1.5 1.5h2v2h-2v-2zM1 13h7v7H1v-7zm1 1v5h5v-5H2zm1.5 1.5h2v2h-2v-2zM9 2h2v2H9V2zm1 3h2v2h-2V5zM9 8h2v2H9V8zm3 1h2v2h-2V9zm3-1h2v2h-2V8zm3 2h2v2h-2v-2zm-9 2h2v2H9v-2zm3 1h2v2h-2v-2zm3-1h2v2h-2v-2zm-6 3h2v2H9v-2zm3 2h2v2h-2v-2zm3-2h3v2h-3v-2zm3 3h2v2h-2v-2zm-3 1h2v2h-2v-2z"
+      />
+    </svg>
+  );
+}
+
 function Check() {
   return (
     <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
@@ -26,14 +44,14 @@ export default function IncidentIllustration({ view }: { view: number }) {
     "Hide private details",
     "BC checklists",
     "Draft & fact check",
-    "Letterhead & PDF",
+    "PDF, Word & QR seal",
   ];
 
   const subtitles = [
-    "Step 1 · Private details never leave your device",
-    "Step 2 · 16 BC incident guides · Instant check",
-    "Step 3 · Clean report, checked against your notes",
-    "Step 4 · Finished offline right in your browser",
+    "Step 1 · Detected names stay on your device",
+    "Step 2 · 16 BC workplace & hotel guides · Flags gaps",
+    "Step 3 · Typed, dictated, or BC sample notes checked",
+    "Step 4 · Restored locally in your browser · QR seal",
   ];
 
   return (
@@ -158,10 +176,11 @@ export default function IncidentIllustration({ view }: { view: number }) {
               <div className="iiInsight" aria-live="polite">
                 <Check />
                 <p>
-                  <strong>Real names never leave your device.</strong>{" "}
+                  <strong>Detected names stay on your device.</strong>{" "}
+                  Review every placeholder before drafting.{" "}
                   {maskProperty
-                    ? "Your hotel name stays hidden during drafting, too."
-                    : "Tap below to hide your hotel name as well."}
+                    ? "Your property name stays hidden, too."
+                    : "Tap below to hide your property name as well."}
                 </p>
               </div>
 
@@ -235,9 +254,9 @@ export default function IncidentIllustration({ view }: { view: number }) {
                   <div className="iiInsight" aria-live="polite">
                     <Check />
                     <p>
-                      <strong>No repetitive forms.</strong> It reads what you
-                      already typed and flags only missing details or conflicts
-                      before drafting.
+                      <strong>Flags unclear wording &amp; missing facts.</strong>{" "}
+                      It reads what you already typed and asks only for gaps or
+                      conflicts before drafting.
                     </p>
                   </div>
 
@@ -285,9 +304,9 @@ export default function IncidentIllustration({ view }: { view: number }) {
                   <div className="iiInsight" aria-live="polite">
                     <Check />
                     <p>
-                      <strong>Picks the right BC checklist automatically.</strong>{" "}
-                      Staff injuries bring up the exact WorkSafeBC Form 7
-                      details needed before drafting.
+                      <strong>Picks the right BC guide automatically.</strong>{" "}
+                      Covers 16 BC workplace &amp; hotel guides, bringing up
+                      WorkSafeBC Form 7 details for staff injuries.
                     </p>
                   </div>
 
@@ -400,25 +419,35 @@ export default function IncidentIllustration({ view }: { view: number }) {
                   <span className="iiRestored">604-555-0192</span> for
                   follow-up.
                 </p>
-                <div className="iiSheetMeta">
-                  <span>
-                    <strong>Format:</strong> Printable PDF (Letter)
-                  </span>
-                  <span>
-                    <strong>Record ID:</strong> 8f3a…c91e
-                  </span>
-                  <span>
-                    <strong>Saved in:</strong> Your browser only
-                  </span>
+                <div className="iiSheetFooter">
+                  <div className="iiSheetMeta">
+                    <span>
+                      <strong>Format:</strong> PDF &amp; Word (.docx)
+                    </span>
+                    <span>
+                      <strong>Storage:</strong> Browser only (0 server saves)
+                    </span>
+                    <span>
+                      <strong>Verify:</strong> incident.gettidemark.com/verify
+                    </span>
+                  </div>
+                  <div className="iiSealBlock">
+                    <SealQr />
+                    <div className="iiSealText">
+                      <strong>Verified UTC</strong>
+                      <span>2026-11-26 04:15Z</span>
+                      <span className="iiSealHash">8f3a…c91e · 0 edits</span>
+                    </div>
+                  </div>
                 </div>
               </div>
 
               <div className="iiInsight" aria-live="polite">
                 <Check />
                 <p>
-                  <strong>Completed offline on your device.</strong> Real names
-                  are restored locally, your letterhead is applied, and your PDF
-                  is ready to print or file.
+                  <strong>Restored locally in your browser.</strong> Your
+                  letterhead and UTC verification seal are applied for PDF or
+                  Word (.docx), with tamper checks at /verify.
                 </p>
               </div>
 

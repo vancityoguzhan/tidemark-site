@@ -1,0 +1,72 @@
+[
+  [
+    "MEMBER 01",
+    "3 PM FD",
+    "OFF",
+    "AM TRN",
+    "7 AM SUPERVISOR",
+    "7 AM FD",
+    "7 AM SUPERVISOR",
+    "OFF"
+  ],
+  [
+    "MEMBER 04",
+    "OFF",
+    "OFF",
+    "OFF",
+    "3 PM FD",
+    "3 PM FD",
+    "OFF",
+    "3 PM FD"
+  ],
+  [
+    "MEMBER 06",
+    "OFF",
+    "7 AM FD",
+    "7 AM FD",
+    "7 AM FD",
+    "OFF",
+    "3 PM FD",
+    "OFF"
+  ],
+  [
+    "MEMBER 03",
+    "11 PM NIGHT AUDIT",
+    "OFF",
+    "OFF",
+    "11 PM NIGHT AUDIT",
+    "11 PM NIGHT AUDIT",
+    "11 PM NIGHT AUDIT",
+    "11 PM NIGHT AUDIT"
+  ],
+  [
+    "MEMBER 02",
+    "7 AM FD",
+    "7 AM SUPERVISOR",
+    "7 AM SUPERVISOR",
+    "OFF",
+    "OFF",
+    "7 AM FD",
+    "7 AM FD"
+  ],
+  [
+    "MEMBER 05",
+    "7 AM SUPERVISOR",
+    "11 PM NIGHT AUDIT",
+    "11 PM NIGHT AUDIT",
+    "OFF",
+    "7 AM SUPERVISOR",
+    "OFF",
+    "7 AM SUPERVISOR"
+  ],
+  [
+    "MEMBER 07",
+    "OFF",
+    "3 PM FD",
+    "3 PM FD",
+    "OFF",
+    "OFF",
+    "OFF",
+    "OFF"
+  ]
+]

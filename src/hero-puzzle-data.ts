@@ -51,6 +51,8 @@ export interface HeroScheduleAnalysis {
   readonly consecutiveRestCount: number;
   readonly shiftMismatches: readonly ShiftMismatch[];
   readonly morganSunOff: boolean;
+  readonly employeeScores: readonly number[];
+  readonly scheduleScore: number;
 }
 
 export interface HeroCellMeta {
@@ -243,22 +245,29 @@ export function analyzeHeroSchedule(
   const tightTurnarounds: TightTurnaround[] = [];
   let consecutiveRestCount = 0;
   const shiftMismatches: ShiftMismatch[] = [];
+  const employeeScores: number[] = [];
 
   for (let r = 0; r < HERO_TEAM.length; r++) {
     const person = HERO_TEAM[r];
     const rowCells = grid[r];
 
     let worked = 0;
+    let rawScore = 100;
     for (let d = 0; d < HERO_DAYS.length; d++) {
       const cell = rowCells[d];
       if (isShiftCode(cell)) {
         worked++;
         if (!person.preferredShifts.includes(cell)) {
           shiftMismatches.push({ row: r, day: d, shift: cell });
+          const isOpposite =
+            (person.preferredShifts.includes("AM") && cell === "PM") ||
+            (person.preferredShifts.includes("PM") && cell === "AM");
+          rawScore -= isOpposite ? 14 : 6;
         }
       }
       if (d < HERO_DAYS.length - 1 && cell === "PM" && rowCells[d + 1] === "AM") {
         tightTurnarounds.push({ row: r, pmDay: d, amDay: d + 1 });
+        rawScore -= 24;
       }
     }
 
@@ -271,8 +280,25 @@ export function analyzeHeroSchedule(
     }
     if (hasContiguousRest(rowCells)) {
       consecutiveRestCount++;
+    } else {
+      rawScore -= 18;
     }
+    if (
+      person.requestedOffDay !== undefined &&
+      rowCells[person.requestedOffDay] !== "Off"
+    ) {
+      rawScore -= 25;
+    }
+
+    employeeScores.push(Math.max(0, Math.min(100, Math.round(rawScore))));
   }
+
+  const avgScore =
+    employeeScores.reduce((sum, score) => sum + score, 0) /
+    Math.max(1, HERO_TEAM.length);
+  const scheduleScore = Math.round(
+    avgScore * (coveredShifts / Math.max(1, requiredShifts)),
+  );
 
   const morganIndex = HERO_TEAM.findIndex((p) => p.requestedOffDay !== undefined);
   const morganReqDay =
@@ -290,6 +316,8 @@ export function analyzeHeroSchedule(
     consecutiveRestCount,
     shiftMismatches,
     morganSunOff,
+    employeeScores,
+    scheduleScore,
   };
 }
 

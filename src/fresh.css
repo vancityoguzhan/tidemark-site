@@ -156,8 +156,7 @@ body {
 .fProduct .piCanvas button:focus-visible,
 .fProduct .piCanvas a:focus-visible,
 .fApproach summary:focus-visible,
-.fApproach a:focus-visible,
-.fSuiteItem:first-child a:focus-visible {
+.fApproach a:focus-visible {
   outline-color: var(--f-shift-light-accent);
 }
 .fIncident a:focus-visible,
@@ -166,8 +165,7 @@ body {
   outline-color: var(--f-incident-accent);
 }
 .fIncident .iiCanvas button:focus-visible,
-.fIncident .iiCanvas a:focus-visible,
-.fSuiteItem:last-child a:focus-visible {
+.fIncident .iiCanvas a:focus-visible {
   outline-color: var(--f-incident-light-accent);
 }
 .freshSite a:hover {
@@ -221,7 +219,8 @@ body {
 }
 
 .fHeaderWrap {
-  position: relative;
+  position: absolute;
+  inset: 0 0 auto;
   z-index: 3;
   background: transparent;
   color: var(--f-tide-ink);
@@ -294,7 +293,7 @@ main#fmain {
 }
 .fTidalLayer {
   position: absolute;
-  top: -260px;
+  top: 0;
   left: 0;
   right: 0;
   bottom: 0;
@@ -326,26 +325,6 @@ main#fmain {
   gap: 22px;
   padding-block: 14px 58px;
   justify-items: center;
-}
-.fHeroCopy {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  width: 100%;
-  max-width: 960px;
-  min-width: 0;
-}
-.fHeroCopy > p {
-  max-width: 54ch;
-  color: var(--f-tide-muted);
-  margin-top: 12px;
-  font-size: var(--f-text-body);
-  text-wrap: pretty;
-}
-.fShiftInline {
-  color: #b8c1ff;
-  font-weight: 600;
 }
 .fButton {
   display: inline-flex;
@@ -486,12 +465,39 @@ main#fmain {
   font-weight: 600;
   color: var(--f-tide-ink);
 }
+.fPersonHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
 .fPersonName {
   display: block;
   font-size: var(--f-text-sm);
   font-weight: 600;
   color: var(--f-tide-ink);
   line-height: 1.2;
+}
+.fPersonScore {
+  font-size: 0.75rem;
+  line-height: 1.2;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  padding: 2px 6px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+.fPersonScore[data-tone="tension"] {
+  background: rgba(216, 164, 127, 0.16);
+  color: #f5cfb2;
+}
+.fPersonScore[data-tone="neutral"] {
+  background: rgba(242, 239, 233, 0.08);
+  color: #d6dce6;
+}
+.fPersonScore[data-tone="calm"] {
+  background: rgba(157, 168, 255, 0.16);
+  color: #cfd5ff;
 }
 .fPersonRule {
   display: block;
@@ -560,8 +566,8 @@ main#fmain {
   padding-top: 10px;
   border-top: 1px solid rgba(242, 239, 233, 0.12);
   display: grid;
-  grid-template-columns: 0.9fr 1fr 0.95fr 1.45fr;
-  gap: 14px;
+  grid-template-columns: 1.15fr 0.8fr 0.78fr 0.92fr 1.65fr;
+  gap: 16px;
 }
 .fWeekLedger > div {
   display: flex;
@@ -587,6 +593,49 @@ main#fmain {
 }
 .fWeekLedger dd[data-tone="calm"] {
   color: #b8c1ff;
+}
+.fScoreValue {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+}
+.fScoreMax {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--f-tide-muted);
+}
+.fScoreDelta {
+  font-size: 0.75rem;
+  line-height: 1.2;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(157, 168, 255, 0.16);
+  color: #cfd5ff;
+}
+.fScoreTrack {
+  display: block;
+  height: 4px;
+  width: 100%;
+  max-width: 140px;
+  margin-top: 5px;
+  border-radius: 999px;
+  background: rgba(242, 239, 233, 0.12);
+  overflow: hidden;
+}
+.fScoreFill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  transition:
+    width 320ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 240ms ease;
+}
+.fScoreFill[data-tone="tension"] {
+  background: #d8a47f;
+}
+.fScoreFill[data-tone="calm"] {
+  background: var(--f-shift-accent);
 }
 .fWeekFooter {
   margin-top: 10px;
@@ -622,70 +671,6 @@ main#fmain {
   max-width: 24ch;
   text-align: right;
   line-height: 1.45;
-}
-
-.fSuiteBand {
-  position: relative;
-  z-index: 2;
-  background: var(--f-paper);
-  border-bottom: 1px solid var(--f-line);
-}
-.fSuiteGrid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-.fSuiteItem {
-  padding-block: 40px;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-.fSuiteItem:first-child {
-  padding-right: 48px;
-  border-right: 1px solid var(--f-line);
-}
-.fSuiteItem:last-child {
-  padding-left: 48px;
-}
-.fSuiteItem h3 {
-  font-family: "Newsreader", Georgia, serif;
-  font-size: var(--f-text-body);
-  font-weight: 500;
-  color: var(--f-ink);
-}
-.fSuiteItem p {
-  font-size: var(--f-text-body);
-  color: var(--f-muted);
-  line-height: 1.55;
-  max-width: 52ch;
-  text-wrap: pretty;
-}
-.fSuiteActions {
-  display: flex;
-  align-items: center;
-  justify-content: flex-start;
-  flex-wrap: wrap;
-  gap: 10px 20px;
-  margin-top: auto;
-  padding-top: 6px;
-}
-.fSuiteActions a {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  min-height: 44px;
-  font-size: var(--f-text-sm);
-  font-weight: 650;
-  color: var(--f-shift-light-accent);
-}
-.fSuiteItem:last-child .fSuiteActions a {
-  color: var(--f-incident-light-accent);
-}
-.fSuiteActions span {
-  font-size: var(--f-text-sm);
-  color: var(--f-muted);
-  padding-left: 20px;
-  border-left: 1px solid var(--f-line);
 }
 
 .fProduct {
@@ -810,28 +795,6 @@ main#fmain {
   margin-top: 0;
   padding-top: 8px;
 }
-.fSteps {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.fSteps li {
-  display: block;
-  border-top: 1px solid var(--f-shift-mist-line);
-  padding: 28px 0;
-}
-.fSteps li > div {
-  display: grid;
-  grid-template-columns: minmax(0, 460px) minmax(0, 1fr);
-  gap: 64px;
-  align-items: start;
-}
-.fSteps p {
-  max-width: 54ch;
-  color: var(--f-muted);
-  font-size: var(--f-text-body);
-  margin-top: 0;
-}
 .fDetails {
   border-top: 1px solid var(--f-shift-mist-line);
   margin-top: 20px;
@@ -890,6 +853,18 @@ main#fmain {
   margin-top: 10px !important;
   font-size: var(--f-text-sm);
   color: var(--f-incident-muted);
+}
+.fIncidentMeta a {
+  color: var(--f-incident-accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(216, 164, 127, 0.45);
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+.fIncidentMeta a:hover {
+  color: var(--f-incident-accent-hover);
+  text-decoration-color: currentColor;
 }
 .fIncident .fTourButtons button {
   border-bottom-color: var(--f-incident-line);
@@ -1178,19 +1153,12 @@ main#fmain {
     min-height: 220px;
   }
   .fApproach .fSectionHead,
-  .fSteps li > div,
   .fContactGrid {
     grid-template-columns: minmax(0, 360px) minmax(0, 1fr);
     gap: 40px;
   }
   .fStory {
     gap: 44px;
-  }
-  .fSuiteItem:first-child {
-    padding-right: 32px;
-  }
-  .fSuiteItem:last-child {
-    padding-left: 32px;
   }
 }
 
@@ -1228,6 +1196,14 @@ main#fmain {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px 16px;
   }
+  .fScoreCell {
+    grid-column: 1 / -1;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(242, 239, 233, 0.08);
+  }
+  .fScoreTrack {
+    max-width: none;
+  }
   .fWeekFooter {
     flex-direction: column;
     align-items: flex-start;
@@ -1260,30 +1236,12 @@ main#fmain {
   .fTourText p {
     max-width: 65ch;
   }
-  .fApproach .fSectionHead,
-  .fSteps li > div {
+  .fApproach .fSectionHead {
     grid-template-columns: minmax(0, 1fr);
     gap: 14px;
   }
   .fApproach .fSectionHead > p {
     padding-top: 0;
-  }
-  .fSteps p {
-    max-width: 65ch;
-  }
-  .fSuiteGrid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .fSuiteItem {
-    padding-block: 28px;
-  }
-  .fSuiteItem:first-child {
-    padding-right: 0;
-    border-right: 0;
-    border-bottom: 1px solid var(--f-line);
-  }
-  .fSuiteItem:last-child {
-    padding-left: 0;
   }
   .fIncidentHead {
     display: block;
@@ -1372,6 +1330,7 @@ main#fmain {
     line-height: 1.45;
   }
   .fPersonRule,
+  .fPersonScore,
   .fDayDemand {
     display: none;
   }
@@ -1402,15 +1361,6 @@ main#fmain {
   .fWeekResult {
     min-height: 112px;
   }
-  .fSuiteActions {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 2px;
-  }
-  .fSuiteActions span {
-    padding-left: 0;
-    border-left: 0;
-  }
   .fProduct {
     padding-block: 56px 46px;
   }
@@ -1430,9 +1380,6 @@ main#fmain {
   }
   .fApproach .fSectionHead {
     margin-bottom: 28px;
-  }
-  .fSteps li {
-    padding-block: 24px;
   }
   .fDetails summary {
     line-height: 1.6;
@@ -2504,19 +2451,61 @@ main#fmain {
   border-radius: 4px;
   font-weight: 650;
 }
-.iiSheetMeta {
+.iiSheetFooter {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px 18px;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px 20px;
   margin-top: 18px;
   padding-top: 14px;
   border-top: 1px solid #e2ddd2;
+}
+.iiSheetMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
   font-size: 12px;
   color: #57524a;
   font-variant-numeric: tabular-nums;
 }
 .iiSheetMeta strong {
   color: #161513;
+}
+.iiSealBlock {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 10px 6px 6px;
+  border-radius: 6px;
+  background: #f5f2eb;
+  border: 1px solid #dfd8ca;
+  flex-shrink: 0;
+}
+.iiQrSvg {
+  display: block;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  border: 1px solid #e2ddd2;
+  border-radius: 3px;
+}
+.iiSealText {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  font-size: 11px;
+  line-height: 1.3;
+  color: #57524a;
+  font-variant-numeric: tabular-nums;
+}
+.iiSealText strong {
+  color: #161513;
+  font-size: 11px;
+  font-weight: 700;
+}
+.iiSealHash {
+  color: #6b4116;
+  font-weight: 600;
 }
 .iiInsight {
   display: flex;
@@ -2605,10 +2594,10 @@ main#fmain {
     grid-template-columns: 1fr 1fr;
   }
   .iiSheetHead,
-  .iiSheetMeta {
+  .iiSheetFooter {
     flex-direction: column;
     align-items: flex-start;
-    gap: 4px;
+    gap: 10px;
   }
   .iiAction {
     max-width: 100%;

@@ -1,9 +1,9 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
-import FreshExperience from "./FreshExperience";
+import TideMark from "./TideMark";
 
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
-    <FreshExperience />
+    <TideMark />
   </React.StrictMode>,
 );

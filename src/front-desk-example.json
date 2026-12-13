@@ -1,0 +1,5287 @@
+{
+  "protagonistId": 11,
+  "protagonistName": "Daniel Reyes",
+  "weeks": [
+    {
+      "start": "2026-03-01",
+      "roster": [
+        {
+          "id": 1,
+          "name": "Claire Moreau",
+          "role": "duty manager",
+          "group": "management",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Prefers mornings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Marcus Reid",
+          "role": "duty manager",
+          "group": "management",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Prefers mornings \u00b7 Covers desk",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "AM",
+              "role": "duty manager"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Sofia Ramirez",
+          "role": "duty manager",
+          "group": "management",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Prefers evenings \u00b7 Covers desk",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "duty manager"
+            },
+            {
+              "code": "PM",
+              "role": "duty manager"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "name": "Kenji Takahashi",
+          "role": "duty manager",
+          "group": "management",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Prefers evenings \u00b7 Covers desk",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "PM",
+              "role": "duty manager"
+            },
+            {
+              "code": "PM",
+              "role": "duty manager"
+            },
+            {
+              "code": "PM",
+              "role": "duty manager"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "duty manager"
+            },
+            {
+              "code": "PM",
+              "role": "duty manager"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Hannah Lindqvist",
+          "role": "duty manager",
+          "group": "management",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Prefers mornings \u00b7 Covers desk",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "name": "Harper Lin",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Prefers mornings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Oliver Wong",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Prefers mornings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Maya Patel",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Unavailable Friday afternoon",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "name": "Noah Fujiwara",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Prefers mornings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "name": "Chloe Bennett",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "mid_pref",
+          "note": "Prefers middays",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "name": "Daniel Reyes",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Requested Sun Mar 8 & Fri\u2013Sat Mar 20\u201321 off",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "name": "Amara Okafor",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Prefers evenings",
+          "hours": 32,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "name": "Lucas Weber",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Prefers evenings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "name": "Sora Kim",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Prefers mornings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "name": "Mateo Alvarez",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Prefers evenings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Nadia Haddad",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "mid_pref",
+          "note": "Prefers middays",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 17,
+          "name": "Liam O'Connor",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "part_time",
+          "prefShift": "afternoon_pref",
+          "note": "Part-time \u00b7 Unavailable Thursdays",
+          "hours": 24,
+          "shifts": [
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 18,
+          "name": "Zoe Campbell",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "part_time",
+          "prefShift": "morning_pref",
+          "note": "Part-time \u00b7 Unavailable Friday afternoon",
+          "hours": 24,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 19,
+          "name": "Ethan Park",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "casual",
+          "prefShift": "afternoon_pref",
+          "note": "Casual \u00b7 Weekend & evening cover",
+          "hours": 24,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 20,
+          "name": "Mei Chen",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "casual",
+          "prefShift": "mid_pref",
+          "note": "Casual \u00b7 Peak check-in cover",
+          "hours": 16,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            }
+          ]
+        },
+        {
+          "id": 21,
+          "name": "Elena Kowalski",
+          "role": "concierge",
+          "group": "concierge",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Concierge \u00b7 Covers front desk",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "concierge"
+            },
+            {
+              "code": "AM",
+              "role": "concierge"
+            },
+            {
+              "code": "AM",
+              "role": "concierge"
+            },
+            {
+              "code": "AM",
+              "role": "concierge"
+            },
+            {
+              "code": "AM",
+              "role": "concierge"
+            }
+          ]
+        },
+        {
+          "id": 22,
+          "name": "Julian Vance",
+          "role": "concierge",
+          "group": "concierge",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Concierge \u00b7 Covers bell desk",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "concierge"
+            },
+            {
+              "code": "PM",
+              "role": "bell person"
+            },
+            {
+              "code": "PM",
+              "role": "bell person"
+            },
+            {
+              "code": "PM",
+              "role": "concierge"
+            },
+            {
+              "code": "PM",
+              "role": "bell person"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            }
+          ]
+        },
+        {
+          "id": 23,
+          "name": "Camille Laurent",
+          "role": "concierge",
+          "group": "concierge",
+          "employment": "part_time",
+          "prefShift": "afternoon_pref",
+          "note": "Part-time concierge \u00b7 Covers front desk",
+          "hours": 24,
+          "shifts": [
+            {
+              "code": "AM",
+              "role": "concierge"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "concierge"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            }
+          ]
+        },
+        {
+          "id": 24,
+          "name": "Finn Callahan",
+          "role": "bell person",
+          "group": "bell_team",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Bell desk \u00b7 Mornings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "AM",
+              "role": "bell person"
+            },
+            {
+              "code": "AM",
+              "role": "bell person"
+            },
+            {
+              "code": "AM",
+              "role": "bell person"
+            },
+            {
+              "code": "AM",
+              "role": "bell person"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "bell person"
+            }
+          ]
+        },
+        {
+          "id": 25,
+          "name": "Hugo Beltran",
+          "role": "bell person",
+          "group": "bell_team",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Bell desk \u00b7 Evenings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "PM",
+              "role": "concierge"
+            },
+            {
+              "code": "PM",
+              "role": "concierge"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "bell person"
+            },
+            {
+              "code": "PM",
+              "role": "bell person"
+            },
+            {
+              "code": "PM",
+              "role": "concierge"
+            }
+          ]
+        },
+        {
+          "id": 26,
+          "name": "Samir Joshi",
+          "role": "bell person",
+          "group": "bell_team",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Bell desk \u00b7 Evenings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "PM",
+              "role": "bell person"
+            },
+            {
+              "code": "PM",
+              "role": "bell person"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "bell person"
+            },
+            {
+              "code": "AM",
+              "role": "bell person"
+            },
+            {
+              "code": "AM",
+              "role": "bell person"
+            }
+          ]
+        },
+        {
+          "id": 27,
+          "name": "Riley Decker",
+          "role": "night auditor",
+          "group": "night_audit",
+          "employment": "full_time",
+          "prefShift": "night_pref",
+          "note": "Night audit \u00b7 Full-time",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            }
+          ]
+        },
+        {
+          "id": 28,
+          "name": "Isla MacLeod",
+          "role": "night auditor",
+          "group": "night_audit",
+          "employment": "full_time",
+          "prefShift": "night_pref",
+          "note": "Night audit \u00b7 Full-time",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            }
+          ]
+        },
+        {
+          "id": 29,
+          "name": "Ravi Gupta",
+          "role": "night auditor",
+          "group": "night_audit",
+          "employment": "part_time",
+          "prefShift": "night_pref",
+          "note": "Night audit \u00b7 Part-time",
+          "hours": 24,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            }
+          ]
+        },
+        {
+          "id": 30,
+          "name": "Tessa Novak",
+          "role": "night auditor",
+          "group": "night_audit",
+          "employment": "part_time",
+          "prefShift": "night_pref",
+          "note": "Night audit \u00b7 Weekend relief",
+          "hours": 24,
+          "shifts": [
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            }
+          ]
+        }
+      ],
+      "arrivals": [
+        96,
+        104,
+        112,
+        124,
+        174,
+        186,
+        192
+      ],
+      "departures": [
+        88,
+        94,
+        102,
+        110,
+        118,
+        126,
+        134
+      ],
+      "occupancy": [
+        71.0,
+        74.0,
+        77.0,
+        81.0,
+        86.0,
+        90.0,
+        92.0
+      ],
+      "requests": 3,
+      "requestLabels": [
+        "Amara Okafor \u00b7 Fri\u2013Sat off",
+        "Oliver Wong \u00b7 Sun\u2013Mon off",
+        "Elena Kowalski \u00b7 Sun\u2013Mon off"
+      ]
+    },
+    {
+      "start": "2026-03-08",
+      "roster": [
+        {
+          "id": 1,
+          "name": "Claire Moreau",
+          "role": "duty manager",
+          "group": "management",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Prefers mornings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Marcus Reid",
+          "role": "duty manager",
+          "group": "management",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Prefers mornings \u00b7 Covers desk",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "AM",
+              "role": "duty manager"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Sofia Ramirez",
+          "role": "duty manager",
+          "group": "management",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Prefers evenings \u00b7 Covers desk",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "duty manager"
+            },
+            {
+              "code": "PM",
+              "role": "duty manager"
+            },
+            {
+              "code": "PM",
+              "role": "duty manager"
+            },
+            {
+              "code": "PM",
+              "role": "duty manager"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "name": "Kenji Takahashi",
+          "role": "duty manager",
+          "group": "management",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Prefers evenings \u00b7 Covers desk",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "PM",
+              "role": "duty manager"
+            },
+            {
+              "code": "PM",
+              "role": "duty manager"
+            },
+            {
+              "code": "PM",
+              "role": "duty manager"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Hannah Lindqvist",
+          "role": "duty manager",
+          "group": "management",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Prefers mornings \u00b7 Covers desk",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "name": "Harper Lin",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Prefers mornings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Oliver Wong",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Prefers mornings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Maya Patel",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Unavailable Friday afternoon",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "name": "Noah Fujiwara",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Prefers mornings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "name": "Chloe Bennett",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "mid_pref",
+          "note": "Prefers middays",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "name": "Daniel Reyes",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Requested Sun Mar 8 & Fri\u2013Sat Mar 20\u201321 off",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "name": "Amara Okafor",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Prefers evenings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "name": "Lucas Weber",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Prefers evenings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "name": "Sora Kim",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Prefers mornings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "name": "Mateo Alvarez",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Prefers evenings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Nadia Haddad",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "mid_pref",
+          "note": "Prefers middays",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 17,
+          "name": "Liam O'Connor",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "part_time",
+          "prefShift": "afternoon_pref",
+          "note": "Part-time \u00b7 Unavailable Thursdays",
+          "hours": 24,
+          "shifts": [
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 18,
+          "name": "Zoe Campbell",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "part_time",
+          "prefShift": "morning_pref",
+          "note": "Part-time \u00b7 Unavailable Friday afternoon",
+          "hours": 24,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 19,
+          "name": "Ethan Park",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "casual",
+          "prefShift": "afternoon_pref",
+          "note": "Casual \u00b7 Weekend & evening cover",
+          "hours": 24,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 20,
+          "name": "Mei Chen",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "casual",
+          "prefShift": "mid_pref",
+          "note": "Casual \u00b7 Peak check-in cover",
+          "hours": 8,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            }
+          ]
+        },
+        {
+          "id": 21,
+          "name": "Elena Kowalski",
+          "role": "concierge",
+          "group": "concierge",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Concierge \u00b7 Covers front desk",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "concierge"
+            },
+            {
+              "code": "AM",
+              "role": "concierge"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "concierge"
+            },
+            {
+              "code": "AM",
+              "role": "concierge"
+            }
+          ]
+        },
+        {
+          "id": 22,
+          "name": "Julian Vance",
+          "role": "concierge",
+          "group": "concierge",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Concierge \u00b7 Covers bell desk",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "PM",
+              "role": "concierge"
+            },
+            {
+              "code": "PM",
+              "role": "concierge"
+            },
+            {
+              "code": "PM",
+              "role": "bell person"
+            },
+            {
+              "code": "PM",
+              "role": "bell person"
+            },
+            {
+              "code": "PM",
+              "role": "concierge"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            }
+          ]
+        },
+        {
+          "id": 23,
+          "name": "Camille Laurent",
+          "role": "concierge",
+          "group": "concierge",
+          "employment": "part_time",
+          "prefShift": "afternoon_pref",
+          "note": "Part-time concierge \u00b7 Covers front desk",
+          "hours": 24,
+          "shifts": [
+            {
+              "code": "AM",
+              "role": "concierge"
+            },
+            {
+              "code": "AM",
+              "role": "concierge"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "concierge"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            }
+          ]
+        },
+        {
+          "id": 24,
+          "name": "Finn Callahan",
+          "role": "bell person",
+          "group": "bell_team",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Bell desk \u00b7 Mornings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "bell person"
+            },
+            {
+              "code": "AM",
+              "role": "bell person"
+            },
+            {
+              "code": "PM",
+              "role": "bell person"
+            },
+            {
+              "code": "PM",
+              "role": "bell person"
+            },
+            {
+              "code": "PM",
+              "role": "bell person"
+            }
+          ]
+        },
+        {
+          "id": 25,
+          "name": "Hugo Beltran",
+          "role": "bell person",
+          "group": "bell_team",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Bell desk \u00b7 Evenings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "PM",
+              "role": "bell person"
+            },
+            {
+              "code": "PM",
+              "role": "bell person"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "concierge"
+            },
+            {
+              "code": "PM",
+              "role": "bell person"
+            },
+            {
+              "code": "PM",
+              "role": "concierge"
+            }
+          ]
+        },
+        {
+          "id": 26,
+          "name": "Samir Joshi",
+          "role": "bell person",
+          "group": "bell_team",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Bell desk \u00b7 Evenings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "AM",
+              "role": "bell person"
+            },
+            {
+              "code": "AM",
+              "role": "bell person"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "bell person"
+            },
+            {
+              "code": "AM",
+              "role": "bell person"
+            },
+            {
+              "code": "AM",
+              "role": "bell person"
+            }
+          ]
+        },
+        {
+          "id": 27,
+          "name": "Riley Decker",
+          "role": "night auditor",
+          "group": "night_audit",
+          "employment": "full_time",
+          "prefShift": "night_pref",
+          "note": "Night audit \u00b7 Full-time",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            }
+          ]
+        },
+        {
+          "id": 28,
+          "name": "Isla MacLeod",
+          "role": "night auditor",
+          "group": "night_audit",
+          "employment": "full_time",
+          "prefShift": "night_pref",
+          "note": "Night audit \u00b7 Full-time",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            }
+          ]
+        },
+        {
+          "id": 29,
+          "name": "Ravi Gupta",
+          "role": "night auditor",
+          "group": "night_audit",
+          "employment": "part_time",
+          "prefShift": "night_pref",
+          "note": "Night audit \u00b7 Part-time",
+          "hours": 24,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            }
+          ]
+        },
+        {
+          "id": 30,
+          "name": "Tessa Novak",
+          "role": "night auditor",
+          "group": "night_audit",
+          "employment": "part_time",
+          "prefShift": "night_pref",
+          "note": "Night audit \u00b7 Weekend relief",
+          "hours": 24,
+          "shifts": [
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            }
+          ]
+        }
+      ],
+      "arrivals": [
+        102,
+        108,
+        116,
+        128,
+        184,
+        194,
+        199
+      ],
+      "departures": [
+        96,
+        100,
+        108,
+        114,
+        122,
+        132,
+        140
+      ],
+      "occupancy": [
+        72.0,
+        75.0,
+        78.0,
+        82.0,
+        87.0,
+        91.0,
+        93.0
+      ],
+      "requests": 4,
+      "requestLabels": [
+        "Daniel Reyes \u00b7 Sun Mar 8 off",
+        "Harper Lin \u00b7 Wed\u2013Thu off",
+        "Sora Kim \u00b7 Fri\u2013Sat off",
+        "Finn Callahan \u00b7 Sun\u2013Mon off"
+      ]
+    },
+    {
+      "start": "2026-03-15",
+      "roster": [
+        {
+          "id": 1,
+          "name": "Claire Moreau",
+          "role": "duty manager",
+          "group": "management",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Prefers mornings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "AM",
+              "role": "duty manager"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Marcus Reid",
+          "role": "duty manager",
+          "group": "management",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Prefers mornings \u00b7 Covers desk",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Sofia Ramirez",
+          "role": "duty manager",
+          "group": "management",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Prefers evenings \u00b7 Covers desk",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "duty manager"
+            },
+            {
+              "code": "PM",
+              "role": "duty manager"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "duty manager"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "name": "Kenji Takahashi",
+          "role": "duty manager",
+          "group": "management",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Prefers evenings \u00b7 Covers desk",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "PM",
+              "role": "duty manager"
+            },
+            {
+              "code": "PM",
+              "role": "duty manager"
+            },
+            {
+              "code": "PM",
+              "role": "duty manager"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "duty manager"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Hannah Lindqvist",
+          "role": "duty manager",
+          "group": "management",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Prefers mornings \u00b7 Covers desk",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            },
+            {
+              "code": "AM",
+              "role": "duty manager"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "name": "Harper Lin",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Prefers mornings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Oliver Wong",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Prefers mornings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Maya Patel",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Unavailable Friday afternoon",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "name": "Noah Fujiwara",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Prefers mornings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "name": "Chloe Bennett",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "mid_pref",
+          "note": "Prefers middays",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "name": "Daniel Reyes",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Requested Sun Mar 8 & Fri\u2013Sat Mar 20\u201321 off",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "name": "Amara Okafor",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Prefers evenings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "name": "Lucas Weber",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Prefers evenings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "name": "Sora Kim",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Prefers mornings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "name": "Mateo Alvarez",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Prefers evenings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Nadia Haddad",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "full_time",
+          "prefShift": "mid_pref",
+          "note": "Prefers middays",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 17,
+          "name": "Liam O'Connor",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "part_time",
+          "prefShift": "afternoon_pref",
+          "note": "Part-time \u00b7 Unavailable Thursdays",
+          "hours": 24,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 18,
+          "name": "Zoe Campbell",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "part_time",
+          "prefShift": "morning_pref",
+          "note": "Part-time \u00b7 Unavailable Friday afternoon",
+          "hours": 24,
+          "shifts": [
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            }
+          ]
+        },
+        {
+          "id": 19,
+          "name": "Ethan Park",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "casual",
+          "prefShift": "afternoon_pref",
+          "note": "Casual \u00b7 Weekend & evening cover",
+          "hours": 24,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            },
+            {
+              "code": "PM",
+              "role": "front desk"
+            }
+          ]
+        },
+        {
+          "id": 20,
+          "name": "Mei Chen",
+          "role": "front desk",
+          "group": "front_desk",
+          "employment": "casual",
+          "prefShift": "mid_pref",
+          "note": "Casual \u00b7 Peak check-in cover",
+          "hours": 8,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            }
+          ]
+        },
+        {
+          "id": 21,
+          "name": "Elena Kowalski",
+          "role": "concierge",
+          "group": "concierge",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Concierge \u00b7 Covers front desk",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "concierge"
+            },
+            {
+              "code": "AM",
+              "role": "concierge"
+            },
+            {
+              "code": "MID",
+              "role": "front desk"
+            },
+            {
+              "code": "AM",
+              "role": "concierge"
+            },
+            {
+              "code": "AM",
+              "role": "concierge"
+            }
+          ]
+        },
+        {
+          "id": 22,
+          "name": "Julian Vance",
+          "role": "concierge",
+          "group": "concierge",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Concierge \u00b7 Covers bell desk",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "PM",
+              "role": "concierge"
+            },
+            {
+              "code": "PM",
+              "role": "concierge"
+            },
+            {
+              "code": "PM",
+              "role": "bell person"
+            },
+            {
+              "code": "PM",
+              "role": "bell person"
+            },
+            {
+              "code": "PM",
+              "role": "concierge"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            }
+          ]
+        },
+        {
+          "id": 23,
+          "name": "Camille Laurent",
+          "role": "concierge",
+          "group": "concierge",
+          "employment": "part_time",
+          "prefShift": "afternoon_pref",
+          "note": "Part-time concierge \u00b7 Covers front desk",
+          "hours": 24,
+          "shifts": [
+            {
+              "code": "AM",
+              "role": "concierge"
+            },
+            {
+              "code": "AM",
+              "role": "concierge"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "concierge"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            }
+          ]
+        },
+        {
+          "id": 24,
+          "name": "Finn Callahan",
+          "role": "bell person",
+          "group": "bell_team",
+          "employment": "full_time",
+          "prefShift": "morning_pref",
+          "note": "Bell desk \u00b7 Mornings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "bell person"
+            },
+            {
+              "code": "AM",
+              "role": "bell person"
+            },
+            {
+              "code": "AM",
+              "role": "bell person"
+            },
+            {
+              "code": "AM",
+              "role": "bell person"
+            },
+            {
+              "code": "AM",
+              "role": "bell person"
+            }
+          ]
+        },
+        {
+          "id": 25,
+          "name": "Hugo Beltran",
+          "role": "bell person",
+          "group": "bell_team",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Bell desk \u00b7 Evenings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "PM",
+              "role": "bell person"
+            },
+            {
+              "code": "PM",
+              "role": "bell person"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "AM",
+              "role": "concierge"
+            },
+            {
+              "code": "PM",
+              "role": "bell person"
+            },
+            {
+              "code": "PM",
+              "role": "concierge"
+            }
+          ]
+        },
+        {
+          "id": 26,
+          "name": "Samir Joshi",
+          "role": "bell person",
+          "group": "bell_team",
+          "employment": "full_time",
+          "prefShift": "afternoon_pref",
+          "note": "Bell desk \u00b7 Evenings",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "AM",
+              "role": "bell person"
+            },
+            {
+              "code": "AM",
+              "role": "bell person"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "PM",
+              "role": "bell person"
+            },
+            {
+              "code": "PM",
+              "role": "bell person"
+            },
+            {
+              "code": "PM",
+              "role": "bell person"
+            }
+          ]
+        },
+        {
+          "id": 27,
+          "name": "Riley Decker",
+          "role": "night auditor",
+          "group": "night_audit",
+          "employment": "full_time",
+          "prefShift": "night_pref",
+          "note": "Night audit \u00b7 Full-time",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            }
+          ]
+        },
+        {
+          "id": 28,
+          "name": "Isla MacLeod",
+          "role": "night auditor",
+          "group": "night_audit",
+          "employment": "full_time",
+          "prefShift": "night_pref",
+          "note": "Night audit \u00b7 Full-time",
+          "hours": 40,
+          "shifts": [
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            }
+          ]
+        },
+        {
+          "id": 29,
+          "name": "Ravi Gupta",
+          "role": "night auditor",
+          "group": "night_audit",
+          "employment": "part_time",
+          "prefShift": "night_pref",
+          "note": "Night audit \u00b7 Part-time",
+          "hours": 24,
+          "shifts": [
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            }
+          ]
+        },
+        {
+          "id": 30,
+          "name": "Tessa Novak",
+          "role": "night auditor",
+          "group": "night_audit",
+          "employment": "part_time",
+          "prefShift": "night_pref",
+          "note": "Night audit \u00b7 Weekend relief",
+          "hours": 24,
+          "shifts": [
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "OFF",
+              "role": "OFF"
+            },
+            {
+              "code": "GY",
+              "role": "night auditor"
+            }
+          ]
+        }
+      ],
+      "arrivals": [
+        106,
+        114,
+        122,
+        134,
+        190,
+        201,
+        206
+      ],
+      "departures": [
+        104,
+        108,
+        114,
+        120,
+        128,
+        138,
+        146
+      ],
+      "occupancy": [
+        73.0,
+        76.0,
+        79.0,
+        83.0,
+        88.0,
+        92.0,
+        94.0
+      ],
+      "requests": 3,
+      "requestLabels": [
+        "Daniel Reyes \u00b7 Fri\u2013Sat Mar 20\u201321 off",
+        "Noah Fujiwara \u00b7 Sun\u2013Mon off",
+        "Julian Vance \u00b7 Fri\u2013Sat off"
+      ]
+    }
+  ],
+  "qualityNotes": [
+    {
+      "id": 1,
+      "name": "Claire Moreau",
+      "role": "duty manager",
+      "kind": "covering",
+      "days": [
+        "Sun",
+        "Mon"
+      ],
+      "summary": "Covers front desk on Sun, Mon.",
+      "context": "Qualified secondary role (duty manager \u2192 front desk) during busy check-in days."
+    },
+    {
+      "id": 2,
+      "name": "Marcus Reid",
+      "role": "duty manager",
+      "kind": "covering",
+      "days": [
+        "Thu"
+      ],
+      "summary": "Covers front desk on Thu.",
+      "context": "Qualified secondary role (duty manager \u2192 front desk) during busy check-in days."
+    },
+    {
+      "id": 3,
+      "name": "Sofia Ramirez",
+      "role": "duty manager",
+      "kind": "covering",
+      "days": [
+        "Tue"
+      ],
+      "summary": "Covers front desk on Tue.",
+      "context": "Qualified secondary role (duty manager \u2192 front desk) during busy check-in days."
+    },
+    {
+      "id": 4,
+      "name": "Kenji Takahashi",
+      "role": "duty manager",
+      "kind": "covering",
+      "days": [
+        "Fri",
+        "Sat"
+      ],
+      "summary": "Covers front desk on Fri, Sat.",
+      "context": "Qualified secondary role (duty manager \u2192 front desk) during busy check-in days."
+    },
+    {
+      "id": 5,
+      "name": "Hannah Lindqvist",
+      "role": "duty manager",
+      "kind": "covering",
+      "days": [
+        "Sun",
+        "Wed"
+      ],
+      "summary": "Covers front desk on Sun, Wed.",
+      "context": "Qualified secondary role (duty manager \u2192 front desk) during busy check-in days."
+    },
+    {
+      "id": 9,
+      "name": "Noah Fujiwara",
+      "role": "front desk",
+      "kind": "shiftPref",
+      "days": [
+        "Sun"
+      ],
+      "summary": "Prefers mornings (7 AM) \u00b7 scheduled MID on Sun.",
+      "context": "Covers peak desk demand without short turnarounds or overtime."
+    },
+    {
+      "id": 11,
+      "name": "Daniel Reyes",
+      "role": "front desk",
+      "kind": "split",
+      "days": [
+        "Sun",
+        "Sat"
+      ],
+      "summary": "Days off are split between Sun and Sat.",
+      "context": "Avoids a 10-day work streak into next week\u2019s approved Friday\u2013Saturday break while keeping 40 hours."
+    },
+    {
+      "id": 14,
+      "name": "Sora Kim",
+      "role": "front desk",
+      "kind": "shiftPref",
+      "days": [
+        "Sun",
+        "Mon",
+        "Thu"
+      ],
+      "summary": "Prefers mornings (7 AM) \u00b7 scheduled MID, PM on Sun, Mon, Thu.",
+      "context": "Covers peak desk demand without short turnarounds or overtime."
+    },
+    {
+      "id": 18,
+      "name": "Zoe Campbell",
+      "role": "front desk",
+      "kind": "shiftPref",
+      "days": [
+        "Mon"
+      ],
+      "summary": "Prefers mornings (7 AM) \u00b7 scheduled PM on Mon.",
+      "context": "Covers peak desk demand without short turnarounds or overtime."
+    },
+    {
+      "id": 19,
+      "name": "Ethan Park",
+      "role": "front desk",
+      "kind": "shiftPref",
+      "days": [
+        "Wed"
+      ],
+      "summary": "Prefers evenings (3 PM) \u00b7 scheduled AM on Wed.",
+      "context": "Covers peak desk demand without short turnarounds or overtime."
+    },
+    {
+      "id": 20,
+      "name": "Mei Chen",
+      "role": "front desk",
+      "kind": "shiftPref",
+      "days": [
+        "Fri"
+      ],
+      "summary": "Prefers middays (11 AM) \u00b7 scheduled PM on Fri.",
+      "context": "Covers peak desk demand without short turnarounds or overtime."
+    },
+    {
+      "id": 21,
+      "name": "Elena Kowalski",
+      "role": "concierge",
+      "kind": "covering",
+      "days": [
+        "Thu"
+      ],
+      "summary": "Covers front desk on Thu.",
+      "context": "Qualified secondary role (concierge \u2192 front desk) during busy check-in days."
+    },
+    {
+      "id": 22,
+      "name": "Julian Vance",
+      "role": "concierge",
+      "kind": "covering",
+      "days": [
+        "Tue",
+        "Wed"
+      ],
+      "summary": "Covers bell person on Tue, Wed.",
+      "context": "Qualified secondary role (concierge \u2192 bell person) during busy check-in days."
+    },
+    {
+      "id": 23,
+      "name": "Camille Laurent",
+      "role": "concierge",
+      "kind": "shiftPref",
+      "days": [
+        "Sun",
+        "Mon"
+      ],
+      "summary": "Prefers evenings (3 PM) \u00b7 scheduled AM on Sun, Mon.",
+      "context": "Covers peak desk demand without short turnarounds or overtime."
+    },
+    {
+      "id": 24,
+      "name": "Finn Callahan",
+      "role": "bell person",
+      "kind": "shiftPref",
+      "days": [
+        "Thu",
+        "Fri",
+        "Sat"
+      ],
+      "summary": "Prefers mornings (7 AM) \u00b7 scheduled PM on Thu, Fri, Sat.",
+      "context": "Covers peak desk demand without short turnarounds or overtime."
+    },
+    {
+      "id": 25,
+      "name": "Hugo Beltran",
+      "role": "bell person",
+      "kind": "shiftPref",
+      "days": [
+        "Thu"
+      ],
+      "summary": "Prefers evenings (3 PM) \u00b7 scheduled AM on Thu.",
+      "context": "Covers peak desk demand without short turnarounds or overtime."
+    },
+    {
+      "id": 25,
+      "name": "Hugo Beltran",
+      "role": "bell person",
+      "kind": "covering",
+      "days": [
+        "Thu",
+        "Sat"
+      ],
+      "summary": "Covers concierge on Thu, Sat.",
+      "context": "Qualified secondary role (bell person \u2192 concierge) during busy check-in days."
+    },
+    {
+      "id": 26,
+      "name": "Samir Joshi",
+      "role": "bell person",
+      "kind": "shiftPref",
+      "days": [
+        "Sun",
+        "Mon",
+        "Thu",
+        "Fri",
+        "Sat"
+      ],
+      "summary": "Prefers evenings (3 PM) \u00b7 scheduled AM on Sun, Mon, Thu, Fri, Sat.",
+      "context": "Covers peak desk demand without short turnarounds or overtime."
+    }
+  ],
+  "excelBlocks": [
+    {
+      "sheet": "Mar 1 - Mar 14",
+      "weekDate": "2026-03-01",
+      "rows": [
+        [
+          "Day",
+          "Sunday",
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        [
+          "Date",
+          "2026-03-01",
+          "2026-03-02",
+          "2026-03-03",
+          "2026-03-04",
+          "2026-03-05",
+          "2026-03-06",
+          "2026-03-07"
+        ],
+        [
+          "MANAGEMENT",
+          "4",
+          "3",
+          "3",
+          "3",
+          "4",
+          "4",
+          "4"
+        ],
+        [
+          "CLAIRE MOREAU",
+          "7 AM FD",
+          "7 AM MOD",
+          "7 AM MOD",
+          "7 AM MOD",
+          "7 AM MOD",
+          "OFF",
+          "OFF"
+        ],
+        [
+          "MARCUS REID",
+          "7 AM MOD",
+          "7 AM FD",
+          "OFF",
+          "OFF",
+          "7 AM MOD",
+          "7 AM MOD",
+          "7 AM MOD"
+        ],
+        [
+          "SOFIA RAMIREZ",
+          "OFF",
+          "OFF",
+          "3 PM FD",
+          "3 PM MOD",
+          "3 PM MOD",
+          "3 PM FD",
+          "3 PM FD"
+        ],
+        [
+          "KENJI TAKAHASHI",
+          "3 PM MOD",
+          "3 PM MOD",
+          "3 PM MOD",
+          "OFF",
+          "OFF",
+          "3 PM MOD",
+          "3 PM MOD"
+        ],
+        [
+          "HANNAH LINDQVIST",
+          "7 AM FD",
+          "OFF",
+          "OFF",
+          "7 AM FD",
+          "7 AM FD",
+          "7 AM MOD",
+          "7 AM MOD"
+        ],
+        [
+          "CONCIERGE",
+          "1",
+          "1",
+          "2",
+          "3",
+          "2",
+          "3",
+          "1"
+        ],
+        [
+          "ELENA KOWALSKI",
+          "OFF",
+          "OFF",
+          "9 AM CONC",
+          "9 AM CONC",
+          "9 AM CONC",
+          "9 AM CONC",
+          "9 AM CONC"
+        ],
+        [
+          "JULIAN VANCE",
+          "OFF",
+          "9 AM CONC",
+          "3 PM BELL",
+          "3 PM BELL",
+          "3 PM CONC",
+          "3 PM BELL",
+          "OFF"
+        ],
+        [
+          "CAMILLE LAURENT",
+          "9 AM CONC",
+          "OFF",
+          "OFF",
+          "11 AM FD",
+          "OFF",
+          "3 PM CONC",
+          "OFF"
+        ],
+        [
+          "FRONT DESK",
+          "8",
+          "8",
+          "8",
+          "8",
+          "10",
+          "11",
+          "12"
+        ],
+        [
+          "HARPER LIN",
+          "11 AM FD",
+          "7 AM FD",
+          "7 AM FD",
+          "OFF",
+          "OFF",
+          "7 AM FD",
+          "7 AM FD"
+        ],
+        [
+          "OLIVER WONG",
+          "OFF",
+          "OFF",
+          "7 AM FD",
+          "7 AM FD",
+          "7 AM FD",
+          "7 AM FD",
+          "7 AM FD"
+        ],
+        [
+          "MAYA PATEL",
+          "7 AM FD",
+          "7 AM FD",
+          "7 AM FD",
+          "OFF",
+          "OFF",
+          "7 AM FD",
+          "7 AM FD"
+        ],
+        [
+          "NOAH FUJIWARA",
+          "7 AM FD",
+          "7 AM FD",
+          "OFF",
+          "OFF",
+          "7 AM FD",
+          "7 AM FD",
+          "7 AM FD"
+        ],
+        [
+          "CHLOE BENNETT",
+          "OFF",
+          "OFF",
+          "11 AM FD",
+          "11 AM FD",
+          "11 AM FD",
+          "11 AM FD",
+          "11 AM FD"
+        ],
+        [
+          "DANIEL REYES",
+          "3 PM FD",
+          "OFF",
+          "OFF",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD"
+        ],
+        [
+          "AMARA OKAFOR",
+          "OFF",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD",
+          "OFF",
+          "OFF"
+        ],
+        [
+          "LUCAS WEBER",
+          "3 PM FD",
+          "3 PM FD",
+          "OFF",
+          "OFF",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD"
+        ],
+        [
+          "SORA KIM",
+          "3 PM FD",
+          "11 AM FD",
+          "7 AM FD",
+          "7 AM FD",
+          "7 AM FD",
+          "OFF",
+          "OFF"
+        ],
+        [
+          "MATEO ALVAREZ",
+          "OFF",
+          "OFF",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD"
+        ],
+        [
+          "NADIA HADDAD",
+          "11 AM FD",
+          "3 PM FD",
+          "3 PM FD",
+          "OFF",
+          "OFF",
+          "11 AM FD",
+          "11 AM FD"
+        ],
+        [
+          "LIAM O'CONNOR",
+          "3 PM FD",
+          "OFF",
+          "OFF",
+          "3 PM FD",
+          "OFF",
+          "OFF",
+          "3 PM FD"
+        ],
+        [
+          "ZOE CAMPBELL",
+          "OFF",
+          "3 PM FD",
+          "OFF",
+          "OFF",
+          "OFF",
+          "7 AM FD",
+          "7 AM FD"
+        ],
+        [
+          "ETHAN PARK",
+          "OFF",
+          "OFF",
+          "OFF",
+          "7 AM FD",
+          "3 PM FD",
+          "OFF",
+          "3 PM FD"
+        ],
+        [
+          "MEI CHEN",
+          "OFF",
+          "OFF",
+          "OFF",
+          "OFF",
+          "11 AM FD",
+          "3 PM FD",
+          "OFF"
+        ],
+        [
+          "NIGHT AUDIT",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "3",
+          "3"
+        ],
+        [
+          "RILEY DECKER",
+          "OFF",
+          "OFF",
+          "11 PM AUDIT",
+          "11 PM AUDIT",
+          "11 PM AUDIT",
+          "11 PM AUDIT",
+          "11 PM AUDIT"
+        ],
+        [
+          "ISLA MACLEOD",
+          "11 PM AUDIT",
+          "11 PM AUDIT",
+          "OFF",
+          "OFF",
+          "11 PM AUDIT",
+          "11 PM AUDIT",
+          "11 PM AUDIT"
+        ],
+        [
+          "RAVI GUPTA",
+          "OFF",
+          "11 PM AUDIT",
+          "11 PM AUDIT",
+          "OFF",
+          "OFF",
+          "OFF",
+          "11 PM AUDIT"
+        ],
+        [
+          "TESSA NOVAK",
+          "11 PM AUDIT",
+          "OFF",
+          "OFF",
+          "11 PM AUDIT",
+          "OFF",
+          "11 PM AUDIT",
+          "OFF"
+        ],
+        [
+          "BELL TEAM",
+          "3",
+          "3",
+          "1",
+          "1",
+          "2",
+          "2",
+          "3"
+        ],
+        [
+          "FINN CALLAHAN",
+          "7 AM BELL",
+          "7 AM BELL",
+          "7 AM BELL",
+          "7 AM BELL",
+          "OFF",
+          "OFF",
+          "3 PM BELL"
+        ],
+        [
+          "HUGO BELTRAN",
+          "3 PM CONC",
+          "3 PM CONC",
+          "OFF",
+          "OFF",
+          "3 PM BELL",
+          "3 PM BELL",
+          "3 PM CONC"
+        ],
+        [
+          "SAMIR JOSHI",
+          "3 PM BELL",
+          "3 PM BELL",
+          "OFF",
+          "OFF",
+          "7 AM BELL",
+          "7 AM BELL",
+          "7 AM BELL"
+        ],
+        [
+          "FCST. OCCUPANCY",
+          "71.0%",
+          "74.0%",
+          "77.0%",
+          "81.0%",
+          "86.0%",
+          "90.0%",
+          "92.0%"
+        ],
+        [
+          "FCST. ARRIVALS",
+          "96",
+          "104",
+          "112",
+          "124",
+          "174",
+          "186",
+          "192"
+        ],
+        [
+          "FCST. DEPARTURES",
+          "88",
+          "94",
+          "102",
+          "110",
+          "118",
+          "126",
+          "134"
+        ],
+        [
+          "CRUISE SHIPS",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        [
+          "DEMAND PRESSURE",
+          "60%",
+          "64%",
+          "69%",
+          "75%",
+          "83%",
+          "86%",
+          "88%"
+        ],
+        [
+          "GROUP PICKUP",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "PICKUP TOTAL",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "sheet": "Mar 1 - Mar 14",
+      "weekDate": "2026-03-08",
+      "rows": [
+        [
+          "Day",
+          "Sunday",
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        [
+          "Date",
+          "2026-03-08",
+          "2026-03-09",
+          "2026-03-10",
+          "2026-03-11",
+          "2026-03-12",
+          "2026-03-13",
+          "2026-03-14"
+        ],
+        [
+          "MANAGEMENT",
+          "4",
+          "3",
+          "3",
+          "3",
+          "4",
+          "4",
+          "4"
+        ],
+        [
+          "CLAIRE MOREAU",
+          "7 AM FD",
+          "7 AM FD",
+          "7 AM MOD",
+          "7 AM MOD",
+          "7 AM MOD",
+          "OFF",
+          "OFF"
+        ],
+        [
+          "MARCUS REID",
+          "7 AM MOD",
+          "7 AM MOD",
+          "OFF",
+          "OFF",
+          "7 AM FD",
+          "7 AM MOD",
+          "7 AM MOD"
+        ],
+        [
+          "SOFIA RAMIREZ",
+          "OFF",
+          "OFF",
+          "3 PM FD",
+          "3 PM MOD",
+          "3 PM MOD",
+          "3 PM MOD",
+          "3 PM MOD"
+        ],
+        [
+          "KENJI TAKAHASHI",
+          "3 PM MOD",
+          "3 PM MOD",
+          "3 PM MOD",
+          "OFF",
+          "OFF",
+          "3 PM FD",
+          "3 PM FD"
+        ],
+        [
+          "HANNAH LINDQVIST",
+          "7 AM FD",
+          "OFF",
+          "OFF",
+          "7 AM FD",
+          "7 AM MOD",
+          "7 AM MOD",
+          "7 AM MOD"
+        ],
+        [
+          "CONCIERGE",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "1"
+        ],
+        [
+          "ELENA KOWALSKI",
+          "OFF",
+          "OFF",
+          "9 AM CONC",
+          "9 AM CONC",
+          "7 AM FD",
+          "9 AM CONC",
+          "9 AM CONC"
+        ],
+        [
+          "JULIAN VANCE",
+          "3 PM CONC",
+          "3 PM CONC",
+          "3 PM BELL",
+          "3 PM BELL",
+          "3 PM CONC",
+          "OFF",
+          "OFF"
+        ],
+        [
+          "CAMILLE LAURENT",
+          "9 AM CONC",
+          "9 AM CONC",
+          "OFF",
+          "OFF",
+          "OFF",
+          "3 PM CONC",
+          "OFF"
+        ],
+        [
+          "FRONT DESK",
+          "8",
+          "8",
+          "8",
+          "9",
+          "9",
+          "11",
+          "12"
+        ],
+        [
+          "HARPER LIN",
+          "7 AM FD",
+          "7 AM FD",
+          "7 AM FD",
+          "OFF",
+          "OFF",
+          "7 AM FD",
+          "7 AM FD"
+        ],
+        [
+          "OLIVER WONG",
+          "OFF",
+          "OFF",
+          "7 AM FD",
+          "7 AM FD",
+          "7 AM FD",
+          "7 AM FD",
+          "7 AM FD"
+        ],
+        [
+          "MAYA PATEL",
+          "7 AM FD",
+          "7 AM FD",
+          "7 AM FD",
+          "OFF",
+          "OFF",
+          "7 AM FD",
+          "7 AM FD"
+        ],
+        [
+          "NOAH FUJIWARA",
+          "11 AM FD",
+          "7 AM FD",
+          "OFF",
+          "OFF",
+          "7 AM FD",
+          "7 AM FD",
+          "7 AM FD"
+        ],
+        [
+          "CHLOE BENNETT",
+          "OFF",
+          "OFF",
+          "11 AM FD",
+          "11 AM FD",
+          "11 AM FD",
+          "11 AM FD",
+          "11 AM FD"
+        ],
+        [
+          "DANIEL REYES",
+          "OFF",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD",
+          "OFF"
+        ],
+        [
+          "AMARA OKAFOR",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD",
+          "OFF",
+          "OFF",
+          "3 PM FD"
+        ],
+        [
+          "LUCAS WEBER",
+          "3 PM FD",
+          "3 PM FD",
+          "OFF",
+          "OFF",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD"
+        ],
+        [
+          "SORA KIM",
+          "3 PM FD",
+          "11 AM FD",
+          "7 AM FD",
+          "7 AM FD",
+          "3 PM FD",
+          "OFF",
+          "OFF"
+        ],
+        [
+          "MATEO ALVAREZ",
+          "OFF",
+          "OFF",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD"
+        ],
+        [
+          "NADIA HADDAD",
+          "11 AM FD",
+          "OFF",
+          "OFF",
+          "11 AM FD",
+          "11 AM FD",
+          "11 AM FD",
+          "11 AM FD"
+        ],
+        [
+          "LIAM O'CONNOR",
+          "3 PM FD",
+          "OFF",
+          "OFF",
+          "3 PM FD",
+          "OFF",
+          "OFF",
+          "3 PM FD"
+        ],
+        [
+          "ZOE CAMPBELL",
+          "OFF",
+          "3 PM FD",
+          "OFF",
+          "OFF",
+          "OFF",
+          "7 AM FD",
+          "7 AM FD"
+        ],
+        [
+          "ETHAN PARK",
+          "OFF",
+          "OFF",
+          "OFF",
+          "7 AM FD",
+          "3 PM FD",
+          "OFF",
+          "3 PM FD"
+        ],
+        [
+          "MEI CHEN",
+          "OFF",
+          "OFF",
+          "OFF",
+          "OFF",
+          "OFF",
+          "3 PM FD",
+          "OFF"
+        ],
+        [
+          "NIGHT AUDIT",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "3",
+          "3"
+        ],
+        [
+          "RILEY DECKER",
+          "OFF",
+          "OFF",
+          "11 PM AUDIT",
+          "11 PM AUDIT",
+          "11 PM AUDIT",
+          "11 PM AUDIT",
+          "11 PM AUDIT"
+        ],
+        [
+          "ISLA MACLEOD",
+          "11 PM AUDIT",
+          "11 PM AUDIT",
+          "OFF",
+          "OFF",
+          "11 PM AUDIT",
+          "11 PM AUDIT",
+          "11 PM AUDIT"
+        ],
+        [
+          "RAVI GUPTA",
+          "OFF",
+          "11 PM AUDIT",
+          "11 PM AUDIT",
+          "OFF",
+          "OFF",
+          "11 PM AUDIT",
+          "OFF"
+        ],
+        [
+          "TESSA NOVAK",
+          "11 PM AUDIT",
+          "OFF",
+          "OFF",
+          "11 PM AUDIT",
+          "OFF",
+          "OFF",
+          "11 PM AUDIT"
+        ],
+        [
+          "BELL TEAM",
+          "2",
+          "2",
+          "1",
+          "1",
+          "3",
+          "3",
+          "3"
+        ],
+        [
+          "FINN CALLAHAN",
+          "OFF",
+          "OFF",
+          "7 AM BELL",
+          "7 AM BELL",
+          "3 PM BELL",
+          "3 PM BELL",
+          "3 PM BELL"
+        ],
+        [
+          "HUGO BELTRAN",
+          "3 PM BELL",
+          "3 PM BELL",
+          "OFF",
+          "OFF",
+          "9 AM CONC",
+          "3 PM BELL",
+          "3 PM CONC"
+        ],
+        [
+          "SAMIR JOSHI",
+          "7 AM BELL",
+          "7 AM BELL",
+          "OFF",
+          "OFF",
+          "7 AM BELL",
+          "7 AM BELL",
+          "7 AM BELL"
+        ],
+        [
+          "FCST. OCCUPANCY",
+          "72.0%",
+          "75.0%",
+          "78.0%",
+          "82.0%",
+          "87.0%",
+          "91.0%",
+          "93.0%"
+        ],
+        [
+          "FCST. ARRIVALS",
+          "102",
+          "108",
+          "116",
+          "128",
+          "184",
+          "194",
+          "199"
+        ],
+        [
+          "FCST. DEPARTURES",
+          "96",
+          "100",
+          "108",
+          "114",
+          "122",
+          "132",
+          "140"
+        ],
+        [
+          "CRUISE SHIPS",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        [
+          "DEMAND PRESSURE",
+          "64%",
+          "67%",
+          "72%",
+          "78%",
+          "84%",
+          "87%",
+          "89%"
+        ],
+        [
+          "GROUP PICKUP",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "PICKUP TOTAL",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "sheet": "Mar 15 - Mar 21",
+      "weekDate": "2026-03-15",
+      "rows": [
+        [
+          "Day",
+          "Sunday",
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        [
+          "Date",
+          "2026-03-15",
+          "2026-03-16",
+          "2026-03-17",
+          "2026-03-18",
+          "2026-03-19",
+          "2026-03-20",
+          "2026-03-21"
+        ],
+        [
+          "MANAGEMENT",
+          "4",
+          "3",
+          "3",
+          "3",
+          "4",
+          "4",
+          "4"
+        ],
+        [
+          "CLAIRE MOREAU",
+          "7 AM MOD",
+          "7 AM FD",
+          "7 AM MOD",
+          "7 AM MOD",
+          "7 AM FD",
+          "OFF",
+          "OFF"
+        ],
+        [
+          "MARCUS REID",
+          "7 AM FD",
+          "7 AM MOD",
+          "OFF",
+          "OFF",
+          "7 AM MOD",
+          "7 AM MOD",
+          "7 AM MOD"
+        ],
+        [
+          "SOFIA RAMIREZ",
+          "OFF",
+          "OFF",
+          "3 PM FD",
+          "3 PM MOD",
+          "3 PM MOD",
+          "3 PM FD",
+          "3 PM MOD"
+        ],
+        [
+          "KENJI TAKAHASHI",
+          "3 PM MOD",
+          "3 PM MOD",
+          "3 PM MOD",
+          "OFF",
+          "OFF",
+          "3 PM MOD",
+          "3 PM FD"
+        ],
+        [
+          "HANNAH LINDQVIST",
+          "7 AM FD",
+          "OFF",
+          "OFF",
+          "7 AM FD",
+          "7 AM MOD",
+          "7 AM MOD",
+          "7 AM MOD"
+        ],
+        [
+          "CONCIERGE",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "1"
+        ],
+        [
+          "ELENA KOWALSKI",
+          "OFF",
+          "OFF",
+          "9 AM CONC",
+          "9 AM CONC",
+          "11 AM FD",
+          "9 AM CONC",
+          "9 AM CONC"
+        ],
+        [
+          "JULIAN VANCE",
+          "3 PM CONC",
+          "3 PM CONC",
+          "3 PM BELL",
+          "3 PM BELL",
+          "3 PM CONC",
+          "OFF",
+          "OFF"
+        ],
+        [
+          "CAMILLE LAURENT",
+          "9 AM CONC",
+          "9 AM CONC",
+          "OFF",
+          "OFF",
+          "OFF",
+          "3 PM CONC",
+          "OFF"
+        ],
+        [
+          "FRONT DESK",
+          "8",
+          "8",
+          "8",
+          "9",
+          "9",
+          "11",
+          "12"
+        ],
+        [
+          "HARPER LIN",
+          "7 AM FD",
+          "7 AM FD",
+          "OFF",
+          "OFF",
+          "7 AM FD",
+          "7 AM FD",
+          "7 AM FD"
+        ],
+        [
+          "OLIVER WONG",
+          "OFF",
+          "OFF",
+          "7 AM FD",
+          "7 AM FD",
+          "7 AM FD",
+          "7 AM FD",
+          "7 AM FD"
+        ],
+        [
+          "MAYA PATEL",
+          "7 AM FD",
+          "7 AM FD",
+          "7 AM FD",
+          "OFF",
+          "OFF",
+          "7 AM FD",
+          "7 AM FD"
+        ],
+        [
+          "NOAH FUJIWARA",
+          "OFF",
+          "OFF",
+          "7 AM FD",
+          "7 AM FD",
+          "7 AM FD",
+          "7 AM FD",
+          "7 AM FD"
+        ],
+        [
+          "CHLOE BENNETT",
+          "OFF",
+          "OFF",
+          "11 AM FD",
+          "11 AM FD",
+          "11 AM FD",
+          "11 AM FD",
+          "11 AM FD"
+        ],
+        [
+          "DANIEL REYES",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD",
+          "OFF",
+          "OFF"
+        ],
+        [
+          "AMARA OKAFOR",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD",
+          "OFF",
+          "OFF",
+          "3 PM FD"
+        ],
+        [
+          "LUCAS WEBER",
+          "3 PM FD",
+          "3 PM FD",
+          "OFF",
+          "OFF",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD"
+        ],
+        [
+          "SORA KIM",
+          "11 AM FD",
+          "7 AM FD",
+          "7 AM FD",
+          "7 AM FD",
+          "OFF",
+          "OFF",
+          "7 AM FD"
+        ],
+        [
+          "MATEO ALVAREZ",
+          "OFF",
+          "OFF",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD"
+        ],
+        [
+          "NADIA HADDAD",
+          "11 AM FD",
+          "OFF",
+          "OFF",
+          "11 AM FD",
+          "3 PM FD",
+          "11 AM FD",
+          "11 AM FD"
+        ],
+        [
+          "LIAM O'CONNOR",
+          "OFF",
+          "OFF",
+          "OFF",
+          "3 PM FD",
+          "OFF",
+          "3 PM FD",
+          "3 PM FD"
+        ],
+        [
+          "ZOE CAMPBELL",
+          "3 PM FD",
+          "3 PM FD",
+          "OFF",
+          "OFF",
+          "OFF",
+          "7 AM FD",
+          "OFF"
+        ],
+        [
+          "ETHAN PARK",
+          "OFF",
+          "OFF",
+          "OFF",
+          "OFF",
+          "3 PM FD",
+          "3 PM FD",
+          "3 PM FD"
+        ],
+        [
+          "MEI CHEN",
+          "OFF",
+          "11 AM FD",
+          "OFF",
+          "OFF",
+          "OFF",
+          "OFF",
+          "OFF"
+        ],
+        [
+          "NIGHT AUDIT",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "3",
+          "3"
+        ],
+        [
+          "RILEY DECKER",
+          "OFF",
+          "OFF",
+          "11 PM AUDIT",
+          "11 PM AUDIT",
+          "11 PM AUDIT",
+          "11 PM AUDIT",
+          "11 PM AUDIT"
+        ],
+        [
+          "ISLA MACLEOD",
+          "11 PM AUDIT",
+          "11 PM AUDIT",
+          "OFF",
+          "OFF",
+          "11 PM AUDIT",
+          "11 PM AUDIT",
+          "11 PM AUDIT"
+        ],
+        [
+          "RAVI GUPTA",
+          "OFF",
+          "11 PM AUDIT",
+          "11 PM AUDIT",
+          "OFF",
+          "OFF",
+          "11 PM AUDIT",
+          "OFF"
+        ],
+        [
+          "TESSA NOVAK",
+          "11 PM AUDIT",
+          "OFF",
+          "OFF",
+          "11 PM AUDIT",
+          "OFF",
+          "OFF",
+          "11 PM AUDIT"
+        ],
+        [
+          "BELL TEAM",
+          "2",
+          "2",
+          "1",
+          "1",
+          "3",
+          "3",
+          "3"
+        ],
+        [
+          "FINN CALLAHAN",
+          "OFF",
+          "OFF",
+          "7 AM BELL",
+          "7 AM BELL",
+          "7 AM BELL",
+          "7 AM BELL",
+          "7 AM BELL"
+        ],
+        [
+          "HUGO BELTRAN",
+          "3 PM BELL",
+          "3 PM BELL",
+          "OFF",
+          "OFF",
+          "9 AM CONC",
+          "3 PM BELL",
+          "3 PM CONC"
+        ],
+        [
+          "SAMIR JOSHI",
+          "7 AM BELL",
+          "7 AM BELL",
+          "OFF",
+          "OFF",
+          "3 PM BELL",
+          "3 PM BELL",
+          "3 PM BELL"
+        ],
+        [
+          "FCST. OCCUPANCY",
+          "73.0%",
+          "76.0%",
+          "79.0%",
+          "83.0%",
+          "88.0%",
+          "92.0%",
+          "94.0%"
+        ],
+        [
+          "FCST. ARRIVALS",
+          "106",
+          "114",
+          "122",
+          "134",
+          "190",
+          "201",
+          "206"
+        ],
+        [
+          "FCST. DEPARTURES",
+          "104",
+          "108",
+          "114",
+          "120",
+          "128",
+          "138",
+          "146"
+        ],
+        [
+          "CRUISE SHIPS",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        [
+          "DEMAND PRESSURE",
+          "67%",
+          "71%",
+          "76%",
+          "81%",
+          "86%",
+          "89%",
+          "89%"
+        ],
+        [
+          "GROUP PICKUP",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "PICKUP TOTAL",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "totals": {
+    "covered_units": 402,
+    "required_units": 402,
+    "labour_hours": 3216.0,
+    "approved_honoured": 10,
+    "approved_requests": 10,
+    "consecutive_breaks": 89,
+    "eligible_people": 90,
+    "turnarounds": 0,
+    "hard_errors": 0
+  }
+}
